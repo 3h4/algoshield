@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>Extra Blocker</h2>
+<p>يحظر Extra Blocker المواقع للحاسوب كله حسب جداولك، ومنها المتصفحات المضمنة في تطبيقات أخرى.</p>
+<p>هذا ما يحدث عند التثبيت:</p>
+<ul>
+<li>يوضع البرنامجان <code>extrablocker</code> و<code>extrablockerd</code> في /usr/local/bin، والتطبيق في التطبيقات.</li>
+<li>تبدأ الخدمة وتصبح DNS الحاسوب، لكن فقط بعد أن تجيب على فحص سلامة. وتُحفظ إعدادات DNS القديمة أولًا.</li>
+<li>يُفتح ملف تعريف يوقف DNS الآمن في المتصفحات. وافق عليه في إعدادات النظام ضمن الخصوصية والأمن، ملفات التعريف، أو في macOS الأحدث ضمن عام، إدارة الجهاز.</li>
+<li>تُغلق تطبيقات القائمة عندما تبدأ القائمة. ويصلك إشعار قبل خمس دقائق لتجد وقتًا للحفظ.</li>
+<li>يُثبّت أيضًا Santa من North Pole Security إن كان في الحاسوب macOS 14 أو أحدث ولم يكن فيه Santa نفسه أو أحدث. يمنع Santa تطبيقات قوائمك من البدء. يمكنك استبعاده من تخصيص.</li>
+</ul>
+<p>إذا حدث خطأ، يعيد هذا الأمر الـ DNS فورًا، حتى لو كان التثبيت معطوبًا:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

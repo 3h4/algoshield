@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="bn" dir="ltr" data-root="../" data-page="index.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>html{background:#030818}</style>
+<link rel="preload" as="image" href="../earth/first-frame.webp">
+<title>Extra Blocker</title>
+<meta name="description" content="ফিডগুলো এমনভাবে বানানো যাতে আপনি কখনো না থামেন। ঘুমানোর সময় হলে Extra Blocker সেগুলো বন্ধ করে, পুরো কম্পিউটারে আর প্রতিটি ব্রাউজারে, অন্য অ্যাপে থাকা ব্রাউজারেও।">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Blocker">
+<meta property="og:url" content="https://3h4.github.io/extrablocker/bn/">
+<meta property="og:title" content="Extra Blocker">
+<meta property="og:description" content="রাতটা ফিরিয়ে নিন। ঘুমানোর সময় হলে Extra Blocker পুরো কম্পিউটারে ফিড বন্ধ করে।">
+<meta property="og:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Extra Blocker">
+<meta name="twitter:description" content="রাতটা ফিরিয়ে নিন। ঘুমানোর সময় হলে Extra Blocker পুরো কম্পিউটারে ফিড বন্ধ করে।">
+<meta name="twitter:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta name="twitter:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#0b1324">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../home.css?v=d91b710b2620">
+<link rel="alternate" hreflang="en" href="https://3h4.github.io/extrablocker/">
+<link rel="alternate" hreflang="sv" href="https://3h4.github.io/extrablocker/sv/">
+<link rel="alternate" hreflang="zh-Hans" href="https://3h4.github.io/extrablocker/zh/">
+<link rel="alternate" hreflang="hi" href="https://3h4.github.io/extrablocker/hi/">
+<link rel="alternate" hreflang="es" href="https://3h4.github.io/extrablocker/es/">
+<link rel="alternate" hreflang="fr" href="https://3h4.github.io/extrablocker/fr/">
+<link rel="alternate" hreflang="ar" href="https://3h4.github.io/extrablocker/ar/">
+<link rel="alternate" hreflang="bn" href="https://3h4.github.io/extrablocker/bn/">
+<link rel="alternate" hreflang="pt" href="https://3h4.github.io/extrablocker/pt/">
+<link rel="alternate" hreflang="ru" href="https://3h4.github.io/extrablocker/ru/">
+<link rel="alternate" hreflang="ur" href="https://3h4.github.io/extrablocker/ur/">
+<link rel="alternate" hreflang="id" href="https://3h4.github.io/extrablocker/id/">
+<link rel="alternate" hreflang="de" href="https://3h4.github.io/extrablocker/de/">
+<link rel="alternate" hreflang="ja" href="https://3h4.github.io/extrablocker/ja/">
+<link rel="alternate" hreflang="tr" href="https://3h4.github.io/extrablocker/tr/">
+<link rel="alternate" hreflang="x-default" href="https://3h4.github.io/extrablocker/">
+<link rel="canonical" href="https://3h4.github.io/extrablocker/bn/">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../site.js?v=c0d6aa943505" defer></script>
+<script src="../earth/earth.js?v=3a5f4d58a8da" defer></script>
+<script src="../home.js?v=b64fe645df14" defer></script>
+</head>
+<body id="home">
+<div class="space" aria-hidden="true" data-shader="../earth/earth.frag?v=cb2704602fb4" data-catalog="../earth/stars.bin?v=5bc73b99b178"
+  data-switches="../earth/switches.png?v=085ae786d308" data-day="../earth/day.webp?v=b9cd6074f300" data-night="../earth/night.webp?v=f518e0dcfe8b" data-clouds="../earth/clouds.webp?v=bb95d58bca3f"></div>
+<script>
+// Use the previous frame before the browser paints a reload halfway down the page.
+(() => {
+  const host = document.querySelector('.space')
+  const x = Math.min(1, Math.max(0, (innerWidth / innerHeight - .48) / 1.1))
+  host.style.setProperty('--offset', (.175 * x * x * (3 - 2 * x) - .175) * innerWidth + 'px')
+  try {
+    if (performance.getEntriesByType('navigation')[0]?.type !== 'reload') return
+    const frame = JSON.parse(sessionStorage.getItem('earth-frame'))
+    if (frame?.url !== location.href || frame.width !== innerWidth || frame.height !== innerHeight) return
+    host.classList.add('restoring')
+    host.style.backgroundImage = 'url("' + frame.image + '")'
+    host.style.setProperty('--first-light', frame.light)
+    document.body.style.setProperty('--morning', frame.theme)
+    document.body.classList.toggle('day-mode', Number(frame.theme) >= .52)
+    document.documentElement.style.setProperty('--progress', frame.progress)
+  } catch { /* The static poster also works without storage. */ }
+})()
+</script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="28" height="28">Extra Blocker</a>
+    <nav aria-label="সাইট">
+      <a class="hide-small" href="documentation.html">নথিপত্র</a>
+      <a class="hide-small" href="https://github.com/3h4/extrablocker">GitHub</a>
+      <details class="langs"><summary aria-label="ভাষা"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>বাংলা</span></summary><ul><li><a href="../index.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../sv/index.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="../zh/index.html" hreflang="zh" lang="zh" data-lang="zh">简体中文</a></li><li><a href="../hi/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li><li><a href="../es/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../fr/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../ar/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="../bn/index.html" hreflang="bn" lang="bn" data-lang="bn" aria-current="true">বাংলা</a></li><li><a href="../pt/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="../ru/index.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="../ur/index.html" hreflang="ur" lang="ur" data-lang="ur">اردو</a></li><li><a href="../id/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../de/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../tr/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li></ul></details>
+      <a class="btn btn-small" href="#install">ইনস্টল করুন</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1><span class="moonlit">রাতটা</span> <span class="gold">ফিরিয়ে নিন।</span></h1>
+      <p class="lead">একটা মাত্র ভিডিও দেখার কথা ছিল। এখন মধ্যরাত পেরিয়ে গেছে। Extra Blocker দিয়ে গোটা কম্পিউটারে Facebook, Instagram, TikTok, YouTube, X, LinkedIn আর অন্য ফিডগুলো ব্লক করতে পারেন। <span class="tagline">আসক্তি তৈরি করা অ্যালগরিদম থেকে আপনার মনোযোগ রক্ষা করুন।</span></p>
+      <div class="actions">
+        <a class="btn" href="#install"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>বিনামূল্যে ইনস্টল করুন</a>
+        <a class="btn btn-ghost" href="#a-night">দেখুন কীভাবে কাজ করে</a>
+      </div>
+      <p class="free">Mac, Windows ও Linux এর জন্য ওপেন সোর্স</p>
+    </div>
+
+    <a class="scroll" href="#why"><span>↓</span> সূর্যোদয় পর্যন্ত স্ক্রল করুন</a>
+  </div>
+</section>
+
+<section class="why" aria-labelledby="why">
+  <div class="wrap">
+    <div class="argument">
+      <p class="eyebrow">থামা কেন এত কঠিন</p>
+      <h2 id="why">দোষ আপনার নয়।<br>দোষ ডিজাইনের।</h2>
+      <p class="intro">তামাক কোম্পানিগুলো দশকের পর দশক জানত সিগারেটে আসক্তি হয়, তবু বিক্রি করেছে। Facebook এর প্রথম প্রেসিডেন্ট শন পার্কার বলেছেন, Facebook আর তার পরে আসা অ্যাপগুলো বানানো হয়েছিল মানুষের মনের একটা দুর্বলতাকে কাজে লাগিয়ে আপনার যত বেশি সম্ভব সময় আর মনোযোগ কেড়ে নিতে। তাঁর কথায়, তাঁরা এটা বুঝতেন, তবু করেছেন। <a class="src" href="https://www.cbsnews.com/news/sean-parker-facebook-takes-advantage-of-vulnerability-in-human-psychology/">CBS News, 2017</a></p>
+      <p class="intro">টাকা আসে বিজ্ঞাপন থেকে। 2025 সালে Meta এর <b>201 বিলিয়ন ডলার</b> আয়ের মধ্যে <b>196 বিলিয়ন</b> এসেছে বিজ্ঞাপন থেকে। YouTube বিজ্ঞাপন আর সাবস্ক্রিপশন থেকে <b>60 বিলিয়ন ডলার</b>ের বেশি আয় করেছে। আপনি যত বেশি সময় থাকেন, তারা তত বেশি বিজ্ঞাপন দেখাতে পারে। <a class="src" href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx">Meta, 2026</a> <a class="src" href="https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/">Alphabet, 2026</a></p>
+    </div>
+
+    <div class="hooks">
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c-2-2.6-3.8-4-6-4a4 4 0 0 0 0 8c2.2 0 4-1.4 6-4zm0 0c2 2.6 3.8 4 6 4a4 4 0 0 0 0-8c-2.2 0-4 1.4-6 4z"/></svg>
+        <h3>অফুরন্ত স্ক্রল</h3>
+        <p>ফিড কখনো শেষ হয় না, তাই থামার কোনো স্বাভাবিক জায়গা নেই। অফুরন্ত স্ক্রলের উদ্ভাবক <a href="https://www.npr.org/2026/04/07/nx-s1-5775917/why-infinite-scrolls-inventor-wants-to-kill-his-creation">এখন এটি বাতিল করতে চান</a>।</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg>
+        <h3>অটোপ্লে</h3>
+        <p>থামার সিদ্ধান্ত নেওয়ার আগেই পরের ভিডিও শুরু হয়ে যায়।</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16V11a6 6 0 0 0-12 0v5l-2 2h16zM10 20.5a2 2 0 0 0 4 0"/></svg>
+        <h3>নোটিফিকেশন</h3>
+        <p>একটা শব্দ বা লাল সংখ্যা আপনাকে আবার টেনে আনে, ঠিক যখন আপনি শুতে যাচ্ছিলেন।</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12H9c5 0 2-7 7.5-7M9 12c5 0 2 7 7.5 7"/></svg>
+        <h3>সুপারিশ</h3>
+        <p>আপনি যা দেখেন তা থেকে অ্যালগরিদম শেখে। প্রতিটি নতুন সুপারিশ আপনাকে থেকে যাওয়ার আরেকটি কারণ দেয়। <strong class="hook-end">আপনি আটকে গেছেন। প্রতিটি ক্লিক থেকে অ্যালগরিদম শেখে।</strong></p>
+      </div>
+    </div>
+
+    <div class="court">
+      <p>তামাক কোম্পানিগুলোকে জবাবদিহির আওতায় আনতে দশকের পর দশক লেগেছে। প্রযুক্তি কোম্পানিগুলোর ক্ষেত্রে তা শুরু হয়েছে।</p>
+      <p>ফেব্রুয়ারি 2026 এ ইউরোপীয় কমিশন প্রাথমিকভাবে দেখেছে যে TikTok এর আসক্তি তৈরি করা নকশা, যার মধ্যে আছে অফুরন্ত স্ক্রল, অটোপ্লে আর নোটিফিকেশন, ইউরোপীয় ইউনিয়নের ডিজিটাল সার্ভিসেস অ্যাক্ট লঙ্ঘন করে। TikTok এই সিদ্ধান্ত প্রত্যাখ্যান করেছে। <a class="src" href="https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act">ইউরোপীয় কমিশন</a></p>
+      <p>মার্চ 2026 এ লস অ্যাঞ্জেলেসের একটি জুরি দেখেছে যে Meta ও YouTube তাদের প্ল্যাটফর্মের নকশা বা পরিচালনায় অবহেলা করেছে, এবং আজ 20 বছর বয়সী এক তরুণীর ক্ষতির পেছনে এটি ছিল একটি বড় কারণ। তিনি বলেন, ছোটবেলাতেই তিনি আসক্ত হন এবং ছয় বছর বয়সে YouTube দেখা শুরু করেন। জুরি তাঁকে 60 লাখ ডলার ক্ষতিপূরণ দিয়েছে। এমন হাজার হাজার মামলা অপেক্ষায় আছে। <a class="src" href="https://abc7.com/post/los-angeles-social-media-addiction-trial-jury-finds-instagram-youtube-liable-landmark-court-case/18771272/">ABC7 Los Angeles</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="cost" aria-labelledby="sleep">
+  <div class="wrap cost-in">
+    <div class="clock" aria-hidden="true">
+      <span class="time" dir="ltr">01:47</span>
+      <span class="note">আর মাত্র একটা ভিডিও।</span>
+    </div>
+    <div class="cost-text">
+      <p class="eyebrow">এর দাম</p>
+      <h2 id="sleep">একটা বাজে। তারপর দুটো।</h2>
+      <p>শুরু হয় বিছানায় একটা ভিডিও দিয়ে। তারপর মাঝরাত, আপনি অনেক দেরিতে ঘুমান আর ক্লান্ত হয়ে জাগেন। পরের সন্ধ্যায় আবার একই হয়।</p>
+      <p>গবেষকরা প্রাপ্তবয়স্কদের মধ্যেও একই ধরন দেখেন। 844 জন প্রাপ্তবয়স্কের একটি বেলজিয়ান গবেষণায় বিছানায় ফোন ব্যবহার খারাপ ঘুম ও বেশি ক্লান্তির সাথে যুক্ত ছিল। <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26688552/">Exelmans ও Van den Bulck, 2016</a></p>
+      <p>কোম্পানিগুলো এটা জানে। Netflix এর তৎকালীন প্রধান নির্বাহী রিড হেস্টিংস 2017 সালে বলেছিলেন, কোনো সিরিজে আসক্ত হলে মানুষ গভীর রাত পর্যন্ত জেগে থাকে, তাই কোম্পানিটি আসলে ঘুমের সাথে প্রতিযোগিতা করছে। <a class="src" href="https://www.entrepreneur.com/business-news/netflix-our-biggest-competitor-is-sleep/293004">Entrepreneur</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="numbers" aria-labelledby="day">
+  <div class="wrap">
+    <h2 id="Catch">দিনটাকে <em>কাজে লাগান।</em></h2>
+    <p class="eyebrow">শুধু রাতে নয়</p>
+    <h3 id="day">ফিড দিনটাও নিয়ে নেয়।</h3>
+    <p class="intro">Extra Blocker এগুলো বন্ধ করতে পারে যখন আপনি কাজ বা পড়াশোনা করেন, শুধু ঘুমের সময় নয়।</p>
+    <div class="stats">
+      <div class="stat"><p class="num">4.8 ঘণ্টা</p><p>যুক্তরাষ্ট্রে একজন গড় কিশোর প্রতিদিন এতটা সময় সোশ্যাল মিডিয়ায় কাটায়। <a class="src" href="https://news.gallup.com/poll/512576/teens-spend-average-hours-social-media-per-day.aspx">Gallup, 2023</a></p></div>
+      <div class="stat"><p class="num">40%</p><p>যুক্তরাষ্ট্রের কিশোররা বলে তারা প্রায় সবসময় অনলাইনে থাকে। দশ বছর আগে এটা ছিল 24 শতাংশ। <a class="src" href="https://www.pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/">Pew Research Center, 2025</a></p></div>
+      <div class="stat"><p class="num">11%</p><p>44টি দেশ ও অঞ্চলের 11 থেকে 15 বছরের স্কুলশিক্ষার্থীদের মধ্যে 2022 সালে সোশ্যাল মিডিয়ার সমস্যাজনক ব্যবহারের লক্ষণ দেখা গেছে। 2018 সালে তা ছিল 7 শতাংশ। <a class="src" href="https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health">WHO ইউরোপ, 2024</a></p></div>
+      <div class="stat"><p class="num">47 সেকেন্ড</p><p>গ্লোরিয়া মার্কের 2016 থেকে 2020 সালের গবেষণায় মনোযোগ গড়ে এতক্ষণ একটি পর্দায় থাকত, তারপর সরে যেত। 2003 সালে তা ছিল আড়াই মিনিট। <a class="src" href="https://www.universityofcalifornia.edu/news/how-sharpen-your-attention-and-meet-your-goals-2024">University of California, 2024</a></p></div>
+    </div>
+    <p class="research">সাম্প্রতিক গবেষণাও একই দিকে ইঙ্গিত করে। 2025 সালে প্রায় 1 লাখ অংশগ্রহণকারীর 71টি গবেষণার একটি পর্যালোচনায় দেখা গেছে, বেশি ছোট ভিডিও দেখা দুর্বল মনোযোগ ও আবেগ নিয়ন্ত্রণের দুর্বলতার সাথে যুক্ত। <a class="src" href="https://doi.org/10.1037/bul0000498">Psychological Bulletin, 2025</a></p>
+  </div>
+</section>
+
+<div class="day-reading">
+<section class="focus evidence" id="research" aria-labelledby="attention-title">
+  <div class="wrap">
+    <p class="eyebrow">বাধা</p>
+    <h2 id="attention-title">কী আপনাকে টেনে সরিয়ে নেয়?</h2>
+    <p>মনোরোগ বিশেষজ্ঞ আন্ডার্স হ্যানসেন লক্ষ করেছিলেন, কোনো বই কঠিন হয়ে উঠলেই তিনি ফোনের দিকে হাত বাড়াতেন। Svenska Dagbladet পত্রিকার একটি কলামে তিনি লিখেছেন কী তাঁর কাজে এসেছে। <strong>তিনি ফোনটা অন্য ঘরে রেখে দিলেন এবং আগের মতো পড়তে পারলেন।</strong></p>
+    <a class="src" hreflang="sv" href="https://www.svd.se/a/0VG700/anders-hansens-knep-sa-behaller-du-din-koncentrationsformaga">Anders Hansen · Svenska Dagbladet · 2024 · সুইডিশ ভাষায়</a>
+    <p>যে নোটিফিকেশন আপনি উপেক্ষা করেন, সেটাও আপনার মনোযোগ ভেঙে দিতে পারে। একটি পরীক্ষায় ফোন ভাইব্রেট করলে বা বাজলে মানুষ মনোযোগের একটি কাজে খারাপ করেছিল, এমনকি ফোন না তুললেও।</p>
+    <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26121498/">Stothart ও সহকর্মীরা · Journal of Experimental Psychology: Human Perception and Performance · 2015</a>
+  </div>
+</section>
+
+<section class="focus evidence" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="eyebrow">মনোযোগের সময়</p>
+    <h2 id="access-title">কম ঘন ঘন দেখলে কী বদলায়?</h2>
+    <p>237 জনকে নিয়ে একটি মাঠপর্যায়ের পরীক্ষায় কয়েকজন ফোনের নোটিফিকেশন সঙ্গে সঙ্গে না পেয়ে দিনে তিনবার একসঙ্গে পেতেন। <strong>তাঁরা বেশি মনোযোগী, ভালো মেজাজে এবং ফোনের ওপর বেশি নিয়ন্ত্রণ অনুভব করেন, আর কম চাপের কথা জানান।</strong></p>
+    <a class="src" href="https://doi.org/10.1016/j.chb.2019.07.016">Fitz ও সহকর্মীরা · Computers in Human Behavior · 2019</a>
+    <p>আলাদা একটি র‍্যান্ডমাইজড ট্রায়ালে গবেষকেরা দুই সপ্তাহ স্মার্টফোনে ইন্টারনেট বন্ধ রাখেন। কল, মেসেজ আর কম্পিউটারে ইন্টারনেট চালু ছিল। গড়ে অংশগ্রহণকারীরা টানা মনোযোগের একটি পরীক্ষায় ভালো করেন এবং ভালো মানসিক স্বাস্থ্য ও সুস্থতার কথা জানান।</p>
+    <a class="src" href="https://doi.org/10.1093/pnasnexus/pgaf017">Castelo ও সহকর্মীরা · PNAS Nexus · 2025</a>
+  </div>
+</section>
+
+<section class="focus" aria-labelledby="focus-title">
+  <div class="wrap">
+    <p class="eyebrow">মনোযোগ ও প্রবাহ</p>
+    <h2 id="focus-title">ভাবনা শেষ করার সময়</h2>
+    <p>Deep Work বইয়ে ক্যাল নিউপোর্ট দেখিয়েছেন কীভাবে বাধা ছাড়া পুরো মনোযোগ দিয়ে কঠিন কাজ করা যায়।</p>
+    <p>প্রথমে একই অনুচ্ছেদ তিনবার পড়েন। তারপর সব স্পষ্ট হয়ে আসে আর সময়ের কথা ভুলে যান।</p>
+    <a class="src" href="https://calnewport.com/writing/">Cal Newport · Deep Work · 2016</a>
+    <details>
+      <summary>মনোযোগ নিয়ে গবেষণা</summary>
+      <p>শুরু করার আগেই ঠিক করুন লোভ এলে কী করবেন, যেমন “YouTube খুলতে ইচ্ছে হলে আরেকটা বাক্য লিখব”। 94টি গবেষণায় এমন পরিকল্পনা মানুষকে লক্ষ্যে পৌঁছাতে স্পষ্টভাবে সাহায্য করেছে।</p>
+      <a class="src" href="https://doi.org/10.1016/S0065-2601(06)38002-1">Gollwitzer ও Sheeran · Advances in Experimental Social Psychology · 2006</a>
+      <p>ওঠার আগে লিখে রাখুন কোথা থেকে আবার শুরু করবেন। চারটি গবেষণায়, সময় কম থাকলে এমন ছোট পরিকল্পনা মানুষকে পরের কাজে মন দিতে সাহায্য করেছে।</p>
+      <a class="src" href="https://doi.org/10.1287/orsc.2017.1184">Leroy ও Glomb · Organization Science · 2018</a>
+      <p>গবেষকেরা যখন 124 জন প্রাপ্তবয়স্ককে এক সপ্তাহ দিনে সর্বোচ্চ তিনবার ইমেল দেখতে বলেন, তখন সীমাহীন সপ্তাহের তুলনায় তাঁরা কম চাপ অনুভব করেন।</p>
+      <a class="src" href="https://doi.org/10.1016/j.chb.2014.11.005">Kushlev ও Dunn · Computers in Human Behavior · 2015</a>
+    </details>
+  </div>
+</section>
+
+<section class="turn" aria-labelledby="willpower">
+  <div class="wrap">
+    <h2 id="willpower">ইচ্ছাশক্তি যথেষ্ট নয়।</h2>
+    <p>পর্দার ওপাশে এমন কোম্পানি আছে যারা আপনার এখানে কাটানো প্রতিটি মিনিট থেকে টাকা কামায়। রাত একটায় আপনি ক্লান্ত। অ্যালগরিদম কখনো ক্লান্ত হয় না।</p>
+    <p>ওডিসিয়াস জানতেন তিনি সাইরেনদের গান ঠেকাতে পারবেন না। তাই গান শোনার আগেই তিনি নিজেকে মাস্তুলে বেঁধে রাখতে বলেছিলেন।</p>
+    <p class="punch">Extra Blocker হলো পাল্টা ভার। আপনি সতেজ থাকতে একবার ঠিক করেন, আর কম্পিউটার তা ধরে রাখে।</p>
+  </div>
+</section>
+
+<section tabindex="-1" class="story" id="a-night" aria-labelledby="story">
+  <div class="wrap">
+    <h2 id="story">Extra Blocker এর সাথে এক রাত</h2>
+    <div class="step">
+      <div class="step-text">
+        <p class="kicker">দিনে</p>
+        <h3>সতেজ থাকতেই ঠিক করুন।</h3>
+        <p>সপ্তাহটি একবার এঁকে নিন। তারপর তালিকাগুলো রাতের পর রাত নিজে থেকে চালু ও বন্ধ হয়, আর তালিকার অ্যাপগুলো পাঁচ মিনিট আগে সতর্ক করে বন্ধ করা হয়।</p>
+      </div>
+      <a class="screenshot" data-replay="আবার দেখুন" href="../images/app/bn-schedule.png?v=4de0b8ea5eaa" aria-label="স্ক্রিনশট বড় করুন। রাতে ব্লক করে এমন একটি তালিকাসহ Extra Blocker অ্যাপ 22:00 → 06:00"><img src="../images/app/bn-schedule.png?v=4de0b8ea5eaa" alt="রাতে ব্লক করে এমন একটি তালিকাসহ Extra Blocker অ্যাপ 22:00 → 06:00" width="3240" height="1980" loading="lazy">
+  <div class="film film-schedule" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>সারসংক্ষেপ</span>
+      <span>DNS সুরক্ষা</span>
+      <small>তালিকা</small>
+      <span>Evening scroll</span><span>Workday</span><span>রাত</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>রাত</strong>
+    <div class="film-tabs"><span>ওয়েবসাইট</span><span>অ্যাপ</span><b>সময়সূচি</b></div>
+    <div class="film-week" dir="ltr">
+      <div><small>20</small><small>22</small><small>00</small><small>02</small><small>04</small><small>06</small><small>08</small></div>
+      <span style="--column:0"><small>সোম</small><i></i></span><span style="--column:1"><small>মঙ্গল</small><i></i></span><span style="--column:2"><small>বুধ</small><i></i></span><span style="--column:3"><small>বৃহস্পতি</small><i></i></span><span style="--column:4"><small>শুক্র</small><i></i></span><span style="--column:5"><small>শনি</small><i></i></span><span style="--column:6"><small>রবি</small><i></i></span>
+      <svg viewBox="0 0 24 24"><path d="M3 2L22 14L13 15L9 23Z" fill="white" stroke="#142639" stroke-width="1.5"/></svg>
+    </div>
+    <div class="film-hours" dir="ltr">22:00 → 06:00</div>
+    </div>
+  </div></a>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="আবার দেখুন" href="../images/app/bn-padlock.png?v=45506644cedc" aria-label="স্ক্রিনশট বড় করুন। youtube.com, tiktok.com ও reddit.com সহ Evening scroll তালিকা"><img src="../images/app/bn-padlock.png?v=45506644cedc" alt="youtube.com, tiktok.com ও reddit.com সহ Evening scroll তালিকা" width="3240" height="1980" loading="lazy">
+  <div class="film film-padlock" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>সারসংক্ষেপ</span>
+      <span>DNS সুরক্ষা</span>
+      <small>তালিকা</small>
+      <span>Evening scroll</span><span>Workday</span><span>রাত</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Evening scroll</strong>
+    <div class="film-tabs"><b>ওয়েবসাইট</b><span>অ্যাপ</span><span>সময়সূচি</span></div>
+    <div class="film-field"><bdi class="film-type">reddit.com</bdi><b>ব্লক করুন</b></div>
+    <div class="film-row">youtube.com</div><div class="film-row">tiktok.com</div>
+    <div class="film-row film-add">reddit.com</div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">সন্ধ্যায়</p>
+        <h3>ব্লক করা সহজ। ফেরানো কঠিন।</h3>
+        <p>নতুন ওয়েবসাইট আপনি সবসময় যোগ করতে পারেন। কিছু সরাতে অ্যাডমিনিস্ট্রেটর লাগে, আর তালা 15 মিনিট পর আবার বন্ধ হয়ে যায়।</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="আবার দেখুন" href="../images/app/bn-evening.png?v=49b911bcf8fc" aria-label="স্ক্রিনশট বড় করুন। রাত 1:20 এর সারসংক্ষেপ, তিনটি তালিকার দুটি ব্লক করছে"><img src="../images/app/bn-evening.png?v=49b911bcf8fc" alt="রাত 1:20 এর সারসংক্ষেপ, তিনটি তালিকার দুটি ব্লক করছে" width="3240" height="1980" loading="lazy">
+  <div class="film film-evening" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>সারসংক্ষেপ</span>
+      <span>DNS সুরক্ষা</span>
+      <small>তালিকা</small>
+      <span>Evening scroll</span><span>Workday</span><span>রাত</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>সারসংক্ষেপ</strong>
+    <div class="film-field"><bdi class="film-type">youtube.com</bdi><small dir="ltr">⌘ F</small></div>
+    <div class="film-result">youtube.com ব্লক করেছে রাত<br><b>এখন ব্লক করছে · ছাড়বে 06:00 এ</b></div>
+    <div class="film-row">রাত<b>এখন ব্লক</b></div>
+    <div class="film-row">Workday<b>এখন খোলা</b></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">রাত 1:20</p>
+        <h3>যা কিছু আপনাকে জাগিয়ে রাখে, সব বন্ধ।</h3>
+        <p>অ্যাপকে জিজ্ঞাসা করুন youtube.com কেন খোলে না, সে বলে দেবে কোন তালিকাগুলো এটি আটকাচ্ছে।</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="আবার দেখুন" href="../images/app/bn-protection.png?v=edc261f9bfd2" aria-label="স্ক্রিনশট বড় করুন। সুরক্ষাগুলো ও DNS পরিষেবার তালিকাসহ DNS সুরক্ষা পাতা"><img src="../images/app/bn-protection.png?v=edc261f9bfd2" alt="সুরক্ষাগুলো ও DNS পরিষেবার তালিকাসহ DNS সুরক্ষা পাতা" width="3240" height="1980" loading="lazy">
+  <div class="film film-protection" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>সারসংক্ষেপ</span>
+      <span>DNS সুরক্ষা</span>
+      <small>তালিকা</small>
+      <span>Evening scroll</span><span>Workday</span><span>রাত</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>DNS সুরক্ষা</strong>
+    <div class="film-check"><i>✓</i>কম্পিউটারের DNS Extra Blocker দিয়ে যায়</div>
+    <div class="film-hint">এনক্রিপ্টেড DNS, যা নইলে Extra Blocker এড়িয়ে যেতে পারত। সারাদিন ব্লক থাকে।</div>
+    <div class="film-row">dns.google<i>✓</i></div>
+    <div class="film-row">cloudflare-dns.com<i>✓</i></div>
+    <div class="film-row">quad9.net<i>✓</i></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">সারা রাত</p>
+        <h3>অন্য ব্রাউজারেও লাভ নেই।</h3>
+        <p>ব্লক সব অ্যাপ ও ব্রাউজারে কাজ করে, অন্য অ্যাপে থাকা ব্রাউজারেও। যেসব পরিচিত DNS পরিষেবা দিয়ে এড়ানো যেত, সেগুলো সারাদিন বন্ধ থাকে।</p>
+      </div>
+    </div>
+    <p class="morning"><span>06:00</span> তালিকাগুলো নিজে থেকে ছেড়ে দেয়। আপনি ঘুমিয়েছেন।</p>
+    <div class="setup" id="accounts">
+      <p class="kicker">প্রথম রাতের আগে</p>
+      <h3>এক কম্পিউটারে দুটি অ্যাকাউন্ট</h3>
+      <p>তালা কখনো অ্যাডমিনিস্ট্রেটরের পাসওয়ার্ডের চেয়ে বেশি শক্ত হয় না। তাই কম্পিউটারে দুটি অ্যাকাউন্ট রাখুন এবং একটিকে নাগালের বাইরে রাখুন।</p>
+      <ol>
+        <li><b>একটি সাধারণ অ্যাকাউন্ট</b>, বাকি সব কাজের জন্য, প্রতিদিন। এটি দিয়ে ব্লক যোগ করা যায় কিন্তু সরানো যায় না, আর Extra Blocker আনইনস্টল করা যায় না।</li>
+        <li><b>একটি অ্যাডমিনিস্ট্রেটর অ্যাকাউন্ট</b>, এমন লম্বা পাসওয়ার্ড দিয়ে যা আপনার মুখস্থ নেই। শুধু এটিই তালা খুলতে, ব্লক সরাতে বা Extra Blocker আনইনস্টল করতে পারে।</li>
+        <li><b>রাতে পাসওয়ার্ড হাতের নাগালের বাইরে রাখুন।</b> রাতে ব্লক করা মেসেজ অ্যাপে রাখুন, কাগজে লিখে চিলেকোঠায় রাখুন বা বিশ্বস্ত কাউকে দিন। প্রয়োজনে যেন ফেরত পান তা নিশ্চিত করুন।</li>
+      </ol>
+      <p><a href="documentation.html#padlock">তালা সম্পর্কে আরও জানুন</a></p>
+    </div>
+  </div>
+</section>
+
+<section tabindex="-1" id="install" class="install" aria-labelledby="install-title">
+  <div class="wrap">
+    <p class="eyebrow">আজ রাতেই শুরু করুন</p>
+    <h2 id="install-title">এক লাইনে ইনস্টল করুন</h2>
+
+    <div class="tabs" role="tablist" aria-label="কম্পিউটারের সিস্টেম">
+      <button type="button" role="tab" id="tab-mac" aria-controls="mac" aria-selected="true">Mac</button>
+      <button type="button" role="tab" id="tab-windows" aria-controls="windows" aria-selected="false" tabindex="-1">Windows</button>
+      <button type="button" role="tab" id="tab-linux" aria-controls="linux" aria-selected="false" tabindex="-1">Linux</button>
+    </div>
+
+    <div class="panel on" id="mac" role="tabpanel" aria-labelledby="tab-mac">
+      <h3 class="nojs">Mac</h3>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang bn</code><button class="copy" type="button" data-copied="কপি হয়েছে" data-selected="বাছাই হয়েছে">কপি করুন</button></div>
+      <p>Terminal এ পেস্ট করুন। স্ক্রিপ্ট দেখায় কী হচ্ছে এবং কিছু বদলানোর আগে অ্যাডমিনিস্ট্রেটর চায়।</p>
+    </div>
+
+    <div class="panel" id="windows" role="tabpanel" aria-labelledby="tab-windows">
+      <h3 class="nojs">Windows</h3>
+      <div class="cmd"><code>iex "&amp; { $(irm https://raw.githubusercontent.com/3h4/extrablocker/main/install.ps1) } -Lang bn"</code><button class="copy" type="button" data-copied="কপি হয়েছে" data-selected="বাছাই হয়েছে">কপি করুন</button></div>
+      <p>PowerShell এ পেস্ট করুন। কিছু বদলানোর আগে Windows অ্যাডমিনিস্ট্রেটর চায়।</p>
+    </div>
+
+    <div class="panel" id="linux" role="tabpanel" aria-labelledby="tab-linux">
+      <h3 class="nojs">Linux</h3>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang bn</code><button class="copy" type="button" data-copied="কপি হয়েছে" data-selected="বাছাই হয়েছে">কপি করুন</button></div>
+      <p>একটি টার্মিনালে পেস্ট করুন। কিছু বদলানোর আগে স্ক্রিপ্ট sudo চায়।</p>
+    </div>
+
+    <p class="more"><a href="documentation.html#download">নিজে ডাউনলোড করুন</a> <span aria-hidden="true">·</span> <a href="documentation.html#pause-blocking">সাময়িকভাবে ব্লক বন্ধ করুন</a></p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="22" height="22">Extra Blocker</a>
+    <nav aria-label="লিংক">
+      <a href="documentation.html">নথিপত্র</a>
+      <a href="https://github.com/3h4/extrablocker">GitHub</a>
+      <a href="https://github.com/3h4/extrablocker/releases">সংস্করণ</a>
+      <a href="https://github.com/3h4/extrablocker/blob/main/LICENSE">লাইসেন্স</a>
+    </nav>
+    <p>MIT লাইসেন্সের অধীনে মুক্ত সফটওয়্যার। <span class="machine">যন্ত্রে অনূদিত। <a href="https://github.com/3h4/extrablocker/issues/new?labels=translation&title=Translation%20(bn)%3A%20">অনুবাদের ভুল জানান</a></span></p>
+    <small>পৃথিবীর ছবি NASA Earth Observatory থেকে। <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/">Blue Marble</a>, <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble</a> ও <a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/">মেঘ</a>।</small>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="অ্যাপের স্ক্রিনশট">
+  <div class="viewer-actions">
+    <button type="button" id="zoom" data-fit="স্ক্রিনে মানিয়ে নিন">বড় করুন</button>
+    <button type="button" id="dismiss" autofocus>বন্ধ করুন</button>
+  </div>
+  <div class="viewer-image"><img alt=""></div>
+</dialog>
+</body>
+</html>

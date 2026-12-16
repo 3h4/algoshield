@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>تقریباً مکمل</h2>
+<p>Extra Blocker انسٹال ہو گیا ہے اور سروس چل رہی ہے۔ دو چیزوں کے لیے سسٹم سیٹنگز میں آپ کی منظوری چاہیے، کیونکہ macOS کسی انسٹالر کو یہ کرنے نہیں دیتا:</p>
+<ul>
+<li>براؤزرز میں محفوظ DNS بند کرنے والی <b>پروفائل</b>: اسے رازداری اور سلامتی، پروفائلز میں، یا نئے macOS میں عام، ڈیوائس مینجمنٹ میں منظور کریں۔</li>
+<li><b>Santa</b>، اگر انسٹال ہوا ہو: Santa کے سسٹم ایکسٹینشن کی اجازت دیں (macOS 14: رازداری اور سلامتی میں، macOS 15 اور نئے: عام، لاگ ان آئٹمز اور ایکسٹینشنز میں) اور رازداری اور سلامتی، مکمل ڈسک رسائی میں <code>com.northpolesec.santa.daemon</code> چالو کریں۔ تب تک ایپس صرف ہر منٹ میں ایک بار بند ہوتی ہیں اور بیچ میں دوبارہ کھولی جا سکتی ہیں۔</li>
+</ul>
+<p>Extra Blocker ایپ، ایپس والے حصے میں دکھاتی ہے کہ Santa ابھی انتظار کر رہا ہے یا نہیں۔</p>
+<p>اگر کچھ غلط ہو تو یہ کمانڈ DNS واپس دیتا ہے اور ایپس کو فوراً دوبارہ شروع ہونے دیتا ہے:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>Nästan klart</h2>
+<p>Extra Blocker är installerat och tjänsten är igång. Två saker kräver ditt godkännande i Systeminställningar, eftersom macOS inte låter ett installationsprogram göra dem:</p>
+<ul>
+<li><b>Profilen</b> som stänger av säker DNS i webbläsarna: godkänn den under Integritet och säkerhet, Profiler, eller i nyare macOS under Allmänt, Enhetshantering.</li>
+<li><b>Santa</b>, om det installerades: tillåt systemtillägget från Santa (macOS 14: under Integritet och säkerhet, macOS 15 och senare: under Allmänt, Inloggningsobjekt och tillägg) och slå på <code>com.northpolesec.santa.daemon</code> under Integritet och säkerhet, Fullständig skivåtkomst. Tills dess stängs apparna bara en gång i minuten och kan startas igen däremellan.</li>
+</ul>
+<p>Appen Extra Blocker visar under Appar om Santa fortfarande väntar.</p>
+<p>Om något går fel ger det här kommandot tillbaka DNS och släpper apparna direkt:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

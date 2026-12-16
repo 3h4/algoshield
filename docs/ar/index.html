@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-root="../" data-page="index.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>html{background:#030818}</style>
+<link rel="preload" as="image" href="../earth/first-frame.webp">
+<title>Extra Blocker</title>
+<meta name="description" content="صُممت الخلاصات كي لا تتوقف أبدًا. يغلقها Extra Blocker حين يحين وقت النوم، على الحاسوب كله وفي كل متصفح، حتى المدمجة في تطبيقات أخرى.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Blocker">
+<meta property="og:url" content="https://3h4.github.io/extrablocker/ar/">
+<meta property="og:title" content="Extra Blocker">
+<meta property="og:description" content="استعد ليلك. يغلق Extra Blocker الخلاصات حين يحين وقت النوم، على الحاسوب كله.">
+<meta property="og:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Extra Blocker">
+<meta name="twitter:description" content="استعد ليلك. يغلق Extra Blocker الخلاصات حين يحين وقت النوم، على الحاسوب كله.">
+<meta name="twitter:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta name="twitter:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#0b1324">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../home.css?v=d91b710b2620">
+<link rel="alternate" hreflang="en" href="https://3h4.github.io/extrablocker/">
+<link rel="alternate" hreflang="sv" href="https://3h4.github.io/extrablocker/sv/">
+<link rel="alternate" hreflang="zh-Hans" href="https://3h4.github.io/extrablocker/zh/">
+<link rel="alternate" hreflang="hi" href="https://3h4.github.io/extrablocker/hi/">
+<link rel="alternate" hreflang="es" href="https://3h4.github.io/extrablocker/es/">
+<link rel="alternate" hreflang="fr" href="https://3h4.github.io/extrablocker/fr/">
+<link rel="alternate" hreflang="ar" href="https://3h4.github.io/extrablocker/ar/">
+<link rel="alternate" hreflang="bn" href="https://3h4.github.io/extrablocker/bn/">
+<link rel="alternate" hreflang="pt" href="https://3h4.github.io/extrablocker/pt/">
+<link rel="alternate" hreflang="ru" href="https://3h4.github.io/extrablocker/ru/">
+<link rel="alternate" hreflang="ur" href="https://3h4.github.io/extrablocker/ur/">
+<link rel="alternate" hreflang="id" href="https://3h4.github.io/extrablocker/id/">
+<link rel="alternate" hreflang="de" href="https://3h4.github.io/extrablocker/de/">
+<link rel="alternate" hreflang="ja" href="https://3h4.github.io/extrablocker/ja/">
+<link rel="alternate" hreflang="tr" href="https://3h4.github.io/extrablocker/tr/">
+<link rel="alternate" hreflang="x-default" href="https://3h4.github.io/extrablocker/">
+<link rel="canonical" href="https://3h4.github.io/extrablocker/ar/">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../site.js?v=c0d6aa943505" defer></script>
+<script src="../earth/earth.js?v=3a5f4d58a8da" defer></script>
+<script src="../home.js?v=b64fe645df14" defer></script>
+</head>
+<body id="home">
+<div class="space" aria-hidden="true" data-shader="../earth/earth.frag?v=cb2704602fb4" data-catalog="../earth/stars.bin?v=5bc73b99b178"
+  data-switches="../earth/switches.png?v=085ae786d308" data-day="../earth/day.webp?v=b9cd6074f300" data-night="../earth/night.webp?v=f518e0dcfe8b" data-clouds="../earth/clouds.webp?v=bb95d58bca3f"></div>
+<script>
+// Use the previous frame before the browser paints a reload halfway down the page.
+(() => {
+  const host = document.querySelector('.space')
+  const x = Math.min(1, Math.max(0, (innerWidth / innerHeight - .48) / 1.1))
+  host.style.setProperty('--offset', (.175 * x * x * (3 - 2 * x) - .175) * innerWidth + 'px')
+  try {
+    if (performance.getEntriesByType('navigation')[0]?.type !== 'reload') return
+    const frame = JSON.parse(sessionStorage.getItem('earth-frame'))
+    if (frame?.url !== location.href || frame.width !== innerWidth || frame.height !== innerHeight) return
+    host.classList.add('restoring')
+    host.style.backgroundImage = 'url("' + frame.image + '")'
+    host.style.setProperty('--first-light', frame.light)
+    document.body.style.setProperty('--morning', frame.theme)
+    document.body.classList.toggle('day-mode', Number(frame.theme) >= .52)
+    document.documentElement.style.setProperty('--progress', frame.progress)
+  } catch { /* The static poster also works without storage. */ }
+})()
+</script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="28" height="28">Extra Blocker</a>
+    <nav aria-label="الموقع">
+      <a class="hide-small" href="documentation.html">التوثيق</a>
+      <a class="hide-small" href="https://github.com/3h4/extrablocker">GitHub</a>
+      <details class="langs"><summary aria-label="اللغة"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>العربية</span></summary><ul><li><a href="../index.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../sv/index.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="../zh/index.html" hreflang="zh" lang="zh" data-lang="zh">简体中文</a></li><li><a href="../hi/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li><li><a href="../es/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../fr/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../ar/index.html" hreflang="ar" lang="ar" data-lang="ar" aria-current="true">العربية</a></li><li><a href="../bn/index.html" hreflang="bn" lang="bn" data-lang="bn">বাংলা</a></li><li><a href="../pt/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="../ru/index.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="../ur/index.html" hreflang="ur" lang="ur" data-lang="ur">اردو</a></li><li><a href="../id/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../de/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../tr/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li></ul></details>
+      <a class="btn btn-small" href="#install">التثبيت</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1><span class="moonlit">استعد</span> <span class="gold">ليلك.</span></h1>
+      <p class="lead">كنت تنوي مشاهدة فيديو واحد فقط. الآن تجاوز الوقت منتصف الليل. يتيح لك Extra Blocker حجب Facebook، Instagram، TikTok، YouTube، X، LinkedIn وغيرها من الخلاصات على الحاسوب بأكمله. <span class="tagline">احمِ انتباهك من الخوارزميات المسببة للإدمان.</span></p>
+      <div class="actions">
+        <a class="btn" href="#install"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>ثبّته مجانًا</a>
+        <a class="btn btn-ghost" href="#a-night">شاهد كيف يعمل</a>
+      </div>
+      <p class="free">مفتوح المصدر لأنظمة Mac وWindows وLinux</p>
+    </div>
+
+    <a class="scroll" href="#why"><span>↓</span> مرّر حتى شروق الشمس</a>
+  </div>
+</section>
+
+<section class="why" aria-labelledby="why">
+  <div class="wrap">
+    <div class="argument">
+      <p class="eyebrow">لماذا يصعب التوقف إلى هذا الحد</p>
+      <h2 id="why">ليس الذنب ذنبك.<br>إنه التصميم.</h2>
+      <p class="intro">عرفت شركات التبغ لعقود أن السجائر تسبب الإدمان، وباعتها رغم ذلك. وقد روى شون باركر، أول رئيس لشركة Facebook، أن Facebook والتطبيقات التي جاءت بعده صُممت لتستهلك أكبر قدر ممكن من وقتك وانتباهك، باستغلال ثغرة في النفس البشرية. وقال إنهم كانوا يدركون ذلك، وفعلوه رغم ذلك. <a class="src" href="https://www.cbsnews.com/news/sean-parker-facebook-takes-advantage-of-vulnerability-in-human-psychology/">CBS News, 2017</a></p>
+      <p class="intro">المال يأتي من الإعلانات. من إيرادات Meta البالغة <b>201 مليار دولار</b> في 2025، جاء <b>196 مليارًا</b> من الإعلانات. وجنى YouTube أكثر من <b>60 مليار دولار</b> من الإعلانات والاشتراكات. كلما بقيت أطول، استطاعوا أن يعرضوا عليك إعلانات أكثر. <a class="src" href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx">Meta, 2026</a> <a class="src" href="https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/">Alphabet, 2026</a></p>
+    </div>
+
+    <div class="hooks">
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c-2-2.6-3.8-4-6-4a4 4 0 0 0 0 8c2.2 0 4-1.4 6-4zm0 0c2 2.6 3.8 4 6 4a4 4 0 0 0 0-8c-2.2 0-4 1.4-6 4z"/></svg>
+        <h3>التمرير اللانهائي</h3>
+        <p>الخلاصة لا تنتهي أبدًا، فلا يوجد مكان طبيعي للتوقف. مخترع التمرير اللانهائي <a href="https://www.npr.org/2026/04/07/nx-s1-5775917/why-infinite-scrolls-inventor-wants-to-kill-his-creation">يريد اليوم التخلص منه</a>.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg>
+        <h3>التشغيل التلقائي</h3>
+        <p>يبدأ المقطع التالي قبل أن تجد وقتًا لتقرر التوقف.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16V11a6 6 0 0 0-12 0v5l-2 2h16zM10 20.5a2 2 0 0 0 4 0"/></svg>
+        <h3>الإشعارات</h3>
+        <p>صوت أو رقم أحمر يعيدك، تمامًا حين كنت تنوي النوم.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12H9c5 0 2-7 7.5-7M9 12c5 0 2 7 7.5 7"/></svg>
+        <h3>التوصيات</h3>
+        <p>تتدرب الخوارزمية على ما تشاهده. وكل توصية جديدة تمنحك سببًا آخر للبقاء. <strong class="hook-end">أنت عالق. تتعلم الخوارزمية من كل نقرة.</strong></p>
+      </div>
+    </div>
+
+    <div class="court">
+      <p>استغرق الأمر عقودًا قبل أن تُحاسب شركات التبغ. أما شركات التقنية فقد بدأ الأمر معها.</p>
+      <p>في فبراير 2026 خلصت المفوضية الأوروبية بشكل أولي إلى أن تصميم TikTok المسبب للإدمان، بما في ذلك التمرير اللانهائي والتشغيل التلقائي والإشعارات، يخالف قانون الخدمات الرقمية في الاتحاد الأوروبي. وقد رفضت TikTok هذه النتائج. <a class="src" href="https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act">المفوضية الأوروبية</a></p>
+      <p>في مارس 2026 وجدت هيئة محلفين في لوس أنجلوس أن Meta وYouTube أهملتا في طريقة تصميم منصاتهما أو إدارتها، وأن ذلك كان عاملًا جوهريًا في إلحاق الضرر بشابة عمرها اليوم 20 عامًا. وتقول إنها أدمنت منذ طفولتها وبدأت مشاهدة YouTube في السادسة. ومنحتها هيئة المحلفين 6 ملايين دولار. وآلاف القضايا المشابهة تنتظر. <a class="src" href="https://abc7.com/post/los-angeles-social-media-addiction-trial-jury-finds-instagram-youtube-liable-landmark-court-case/18771272/">ABC7 Los Angeles</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="cost" aria-labelledby="sleep">
+  <div class="wrap cost-in">
+    <div class="clock" aria-hidden="true">
+      <span class="time" dir="ltr">01:47</span>
+      <span class="note">مقطع واحد فقط بعد.</span>
+    </div>
+    <div class="cost-text">
+      <p class="eyebrow">ما الثمن</p>
+      <h2 id="sleep">تصبح الساعة الواحدة. ثم الثانية.</h2>
+      <p>يبدأ الأمر بمقطع واحد في السرير. ثم يصبح منتصف الليل، فتنام متأخرًا جدًا وتستيقظ متعبًا. وفي المساء التالي يتكرر الأمر.</p>
+      <p>يرى الباحثون النمط نفسه لدى البالغين. في دراسة بلجيكية شملت 844 بالغًا، ارتبط استخدام الهاتف في السرير بنوم أسوأ وتعب أكثر. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26688552/">Exelmans و Van den Bulck, 2016</a></p>
+      <p>الشركات تعرف ذلك. قال ريد هاستينغز، الرئيس التنفيذي لشركة Netflix آنذاك، في 2017 إن من يدمن مسلسلًا يسهر حتى وقت متأخر من الليل، ولذلك فالشركة تنافس النوم. <a class="src" href="https://www.entrepreneur.com/business-news/netflix-our-biggest-competitor-is-sleep/293004">Entrepreneur</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="numbers" aria-labelledby="day">
+  <div class="wrap">
+    <h2 id="Catch">اغتنم <em>النهار.</em></h2>
+    <p class="eyebrow">ليس في الليل فقط</p>
+    <h3 id="day">الخلاصات تأخذ النهار أيضًا.</h3>
+    <p class="intro">يستطيع Extra Blocker إغلاقها وأنت تعمل أو تدرس، لا حين يحين وقت النوم فقط.</p>
+    <div class="stats">
+      <div class="stat"><p class="num">4.8 ساعة</p><p>يوميًا على وسائل التواصل الاجتماعي للمراهق العادي في الولايات المتحدة. <a class="src" href="https://news.gallup.com/poll/512576/teens-spend-average-hours-social-media-per-day.aspx">Gallup, 2023</a></p></div>
+      <div class="stat"><p class="num">40%</p><p>من المراهقين في الولايات المتحدة يقولون إنهم متصلون بالإنترنت طوال الوقت تقريبًا. قبل عشر سنوات كانت النسبة 24 في المئة. <a class="src" href="https://www.pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/">Pew Research Center, 2025</a></p></div>
+      <div class="stat"><p class="num">11%</p><p>من تلاميذ المدارس بين 11 و15 عامًا في 44 بلدًا ومنطقة ظهرت عليهم في 2022 علامات استخدام إشكالي لوسائل التواصل الاجتماعي، مقابل 7 في المئة في 2018. <a class="src" href="https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health">المكتب الإقليمي لمنظمة الصحة العالمية لأوروبا، 2024</a></p></div>
+      <div class="stat"><p class="num">47 ثانية</p><p>هي المدة التي كان الانتباه يبقى فيها في المتوسط على شاشة واحدة قبل الانتقال، في دراسات غلوريا مارك بين 2016 و2020. في 2003 كانت دقيقتين ونصفًا. <a class="src" href="https://www.universityofcalifornia.edu/news/how-sharpen-your-attention-and-meet-your-goals-2024">University of California, 2024</a></p></div>
+    </div>
+    <p class="research">وأحدث الأبحاث تشير إلى الاتجاه نفسه. فقد خلصت مراجعة لـ71 دراسة شملت قرابة 100 ألف مشارك في 2025 إلى أن مشاهدة مزيد من المقاطع القصيرة ترتبط بانتباه أضعف وتحكم أضعف في الاندفاع. <a class="src" href="https://doi.org/10.1037/bul0000498">Psychological Bulletin, 2025</a></p>
+  </div>
+</section>
+
+<div class="day-reading">
+<section class="focus evidence" id="research" aria-labelledby="attention-title">
+  <div class="wrap">
+    <p class="eyebrow">المقاطعات</p>
+    <h2 id="attention-title">ما الذي يشدّك بعيدًا؟</h2>
+    <p>لاحظ الطبيب النفسي أندرس هانسن أنه كلما صعب عليه كتاب مدّ يده إلى هاتفه. ويصف في عمود كتبه لصحيفة Svenska Dagbladet ما نجح معه. <strong>ترك هاتفه في غرفة أخرى وصار يقرأ كما كان من قبل.</strong></p>
+    <a class="src" hreflang="sv" href="https://www.svd.se/a/0VG700/anders-hansens-knep-sa-behaller-du-din-koncentrationsformaga">Anders Hansen · Svenska Dagbladet · 2024 · بالسويدية</a>
+    <p>حتى الإشعار الذي تتجاهله قد يقطع تركيزك. في إحدى التجارب كان أداء الناس أسوأ في مهمة تتطلب الانتباه عندما اهتزت هواتفهم أو رنّت، حتى لو لم يلتقطوها أبدًا.</p>
+    <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26121498/">Stothart وزملاؤه · Journal of Experimental Psychology: Human Perception and Performance · 2015</a>
+  </div>
+</section>
+
+<section class="focus evidence" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="eyebrow">وقت للتركيز</p>
+    <h2 id="access-title">ما الذي يتغير حين تتفقد أقل؟</h2>
+    <p>في تجربة ميدانية شملت 237 شخصًا، تلقى بعضهم إشعارات الهاتف مجمعة ثلاث مرات في اليوم بدلًا من وصولها فورًا. <strong>شعروا بانتباه أكبر ومزاج أفضل وسيطرة أكبر على هواتفهم، وأفادوا بضغط أقل.</strong></p>
+    <a class="src" href="https://doi.org/10.1016/j.chb.2019.07.016">Fitz وزملاؤه · Computers in Human Behavior · 2019</a>
+    <p>في تجربة عشوائية أخرى، حجب الباحثون الإنترنت على الهواتف الذكية لمدة أسبوعين. وبقيت المكالمات والرسائل النصية والإنترنت على الحاسوب متاحة. وفي المتوسط كان أداء المشاركين أفضل في اختبار للانتباه المستمر، وأفادوا بصحة نفسية ورفاه أفضل.</p>
+    <a class="src" href="https://doi.org/10.1093/pnasnexus/pgaf017">Castelo وزملاؤه · PNAS Nexus · 2025</a>
+  </div>
+</section>
+
+<section class="focus" aria-labelledby="focus-title">
+  <div class="wrap">
+    <p class="eyebrow">التركيز والتدفق</p>
+    <h2 id="focus-title">وقت لإكمال الفكرة</h2>
+    <p>يشرح كال نيوبورت في كتابه Deep Work كيف ننجز المهام الصعبة حين نمنحها كامل انتباهنا دون انقطاع.</p>
+    <p>في البداية تقرأ الفقرة نفسها ثلاث مرات. ثم تتضح الروابط وتنسى الوقت.</p>
+    <a class="src" href="https://calnewport.com/writing/">Cal Newport · Deep Work · 2016</a>
+    <details>
+      <summary>أبحاث عن التركيز</summary>
+      <p>قرر قبل أن تبدأ ما الذي ستفعله حين تأتيك الرغبة، مثل «إذا أردت فتح YouTube فسأكتب جملة أخرى». في 94 دراسة ساعدت خطط كهذه الناس بوضوح على بلوغ أهدافهم.</p>
+      <a class="src" href="https://doi.org/10.1016/S0065-2601(06)38002-1">Gollwitzer وSheeran · Advances in Experimental Social Psychology · 2006</a>
+      <p>قبل أن تنهض، اكتب من أين ستبدأ من جديد. في أربع دراسات ساعدت خطة قصيرة كهذه الناس على التركيز فيما يليها حين كان الوقت ضيقًا.</p>
+      <a class="src" href="https://doi.org/10.1287/orsc.2017.1184">Leroy وGlomb · Organization Science · 2018</a>
+      <p>حين طلب باحثون من 124 بالغًا أن يتفقدوا البريد ثلاث مرات في اليوم على الأكثر لمدة أسبوع، شعروا بضغط أقل مما في أسبوع بلا حدود.</p>
+      <a class="src" href="https://doi.org/10.1016/j.chb.2014.11.005">Kushlev وDunn · Computers in Human Behavior · 2015</a>
+    </details>
+  </div>
+</section>
+
+<section class="turn" aria-labelledby="willpower">
+  <div class="wrap">
+    <h2 id="willpower">الإرادة وحدها لا تكفي.</h2>
+    <p>على الجانب الآخر من الشاشة شركات تجني المال من كل دقيقة تبقى فيها. في الواحدة ليلًا تكون متعبًا. أما الخوارزمية فلا تتعب أبدًا.</p>
+    <p>كان أوديسيوس يعلم أنه لن يقاوم غناء عرائس البحر. لذلك طلب أن يُربط إلى الصاري قبل أن يسمعه.</p>
+    <p class="punch">Extra Blocker هو الثقل المقابل. تقرر مرة واحدة وأنت مرتاح، ويتمسك الحاسوب بقرارك.</p>
+  </div>
+</section>
+
+<section tabindex="-1" class="story" id="a-night" aria-labelledby="story">
+  <div class="wrap">
+    <h2 id="story">ليلة مع Extra Blocker</h2>
+    <div class="step">
+      <div class="step-text">
+        <p class="kicker">في النهار</p>
+        <h3>قرر وأنت مرتاح.</h3>
+        <p>ارسم الأسبوع مرة واحدة. بعدها تعمل القوائم وتتوقف وحدها ليلة بعد ليلة، وتُغلق التطبيقات في القائمة بعد تحذير قبل خمس دقائق.</p>
+      </div>
+      <a class="screenshot" data-replay="إعادة" href="../images/app/ar-schedule.png?v=2e4132cfb1c4" aria-label="تكبير لقطة الشاشة. تطبيق Extra Blocker مع قائمة تحظر في الليل 22:00 → 06:00"><img src="../images/app/ar-schedule.png?v=2e4132cfb1c4" alt="تطبيق Extra Blocker مع قائمة تحظر في الليل 22:00 → 06:00" width="3240" height="1980" loading="lazy">
+  <div class="film film-schedule" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>نظرة عامة</span>
+      <span>حماية DNS</span>
+      <small>القوائم</small>
+      <span>Evening scroll</span><span>Workday</span><span>الليل</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>الليل</strong>
+    <div class="film-tabs"><span>المواقع</span><span>التطبيقات</span><b>الجدول</b></div>
+    <div class="film-week" dir="ltr">
+      <div><small>20</small><small>22</small><small>00</small><small>02</small><small>04</small><small>06</small><small>08</small></div>
+      <span style="--column:0"><small>الاثنين</small><i></i></span><span style="--column:1"><small>الثلاثاء</small><i></i></span><span style="--column:2"><small>الأربعاء</small><i></i></span><span style="--column:3"><small>الخميس</small><i></i></span><span style="--column:4"><small>الجمعة</small><i></i></span><span style="--column:5"><small>السبت</small><i></i></span><span style="--column:6"><small>الأحد</small><i></i></span>
+      <svg viewBox="0 0 24 24"><path d="M3 2L22 14L13 15L9 23Z" fill="white" stroke="#142639" stroke-width="1.5"/></svg>
+    </div>
+    <div class="film-hours" dir="ltr">22:00 → 06:00</div>
+    </div>
+  </div></a>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="إعادة" href="../images/app/ar-padlock.png?v=2f33302eb86e" aria-label="تكبير لقطة الشاشة. قائمة Evening scroll مع youtube.com وtiktok.com وreddit.com"><img src="../images/app/ar-padlock.png?v=2f33302eb86e" alt="قائمة Evening scroll مع youtube.com وtiktok.com وreddit.com" width="3240" height="1980" loading="lazy">
+  <div class="film film-padlock" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>نظرة عامة</span>
+      <span>حماية DNS</span>
+      <small>القوائم</small>
+      <span>Evening scroll</span><span>Workday</span><span>الليل</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Evening scroll</strong>
+    <div class="film-tabs"><b>المواقع</b><span>التطبيقات</span><span>الجدول</span></div>
+    <div class="film-field"><bdi class="film-type">reddit.com</bdi><b>حظر</b></div>
+    <div class="film-row">youtube.com</div><div class="film-row">tiktok.com</div>
+    <div class="film-row film-add">reddit.com</div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">في المساء</p>
+        <h3>سهل الحظر. صعب التراجع.</h3>
+        <p>يمكنك دائمًا إضافة موقع جديد. أما إزالة أي شيء فتتطلب مسؤولًا، ويُغلق القفل مجددًا بعد 15 دقيقة.</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="إعادة" href="../images/app/ar-evening.png?v=088b0cdd1444" aria-label="تكبير لقطة الشاشة. النظرة العامة في الساعة 1:20 ليلًا مع ثلاث قوائم، اثنتان منها تحظران"><img src="../images/app/ar-evening.png?v=088b0cdd1444" alt="النظرة العامة في الساعة 1:20 ليلًا مع ثلاث قوائم، اثنتان منها تحظران" width="3240" height="1980" loading="lazy">
+  <div class="film film-evening" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>نظرة عامة</span>
+      <span>حماية DNS</span>
+      <small>القوائم</small>
+      <span>Evening scroll</span><span>Workday</span><span>الليل</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>نظرة عامة</strong>
+    <div class="film-field"><bdi class="film-type">youtube.com</bdi><small dir="ltr">⌘ F</small></div>
+    <div class="film-result">youtube.com محظور بواسطة الليل<br><b>تحظر الآن · تُفرج الساعة 06:00</b></div>
+    <div class="film-row">الليل<b>تحظر الآن</b></div>
+    <div class="film-row">Workday<b>متاح الآن</b></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">الساعة 1:20 ليلًا</p>
+        <h3>كل ما يبقيك مستيقظًا مغلق.</h3>
+        <p>اسأل التطبيق لماذا لا يُفتح youtube.com، فيخبرك أي القوائم توقفه.</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="إعادة" href="../images/app/ar-protection.png?v=0a6dfa1c9ff4" aria-label="تكبير لقطة الشاشة. صفحة حماية DNS مع وسائل الحماية وقائمة خدمات DNS"><img src="../images/app/ar-protection.png?v=0a6dfa1c9ff4" alt="صفحة حماية DNS مع وسائل الحماية وقائمة خدمات DNS" width="3240" height="1980" loading="lazy">
+  <div class="film film-protection" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>نظرة عامة</span>
+      <span>حماية DNS</span>
+      <small>القوائم</small>
+      <span>Evening scroll</span><span>Workday</span><span>الليل</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>حماية DNS</strong>
+    <div class="film-check"><i>✓</i>يمر DNS الحاسوب عبر Extra Blocker</div>
+    <div class="film-hint">DNS مشفّر قد يتجاوز Extra Blocker لولا ذلك. يُحظر طوال اليوم.</div>
+    <div class="film-row">dns.google<i>✓</i></div>
+    <div class="film-row">cloudflare-dns.com<i>✓</i></div>
+    <div class="film-row">quad9.net<i>✓</i></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">طوال الليل</p>
+        <h3>لن يفيدك متصفح آخر.</h3>
+        <p>يسري الحظر على كل التطبيقات والمتصفحات، حتى المدمجة منها في تطبيقات أخرى. وخدمات DNS المعروفة التي قد تتجاوزه مغلقة طوال اليوم.</p>
+      </div>
+    </div>
+    <p class="morning"><span>06:00</span> تُفرج القوائم وحدها. لقد نمت.</p>
+    <div class="setup" id="accounts">
+      <p class="kicker">قبل الليلة الأولى</p>
+      <h3>حسابان على حاسوب واحد</h3>
+      <p>القفل لا يكون أقوى أبدًا من كلمة سر المسؤول. لذلك اجعل في الحاسوب حسابين وأبقِ أحدهما بعيدًا عن متناولك.</p>
+      <ol>
+        <li><b>حساب عادي</b> لكل ما عدا ذلك، كل يوم. يستطيع إضافة حظر لكنه لا يستطيع إزالته، ولا يستطيع إلغاء تثبيت Extra Blocker.</li>
+        <li><b>حساب مسؤول</b> بكلمة سر طويلة لا تحفظها. هو وحده يستطيع فتح القفل أو إزالة حظر أو إلغاء تثبيت Extra Blocker.</li>
+        <li><b>أبعد كلمة المرور عن متناولك ليلًا.</b> استخدم خدمة مراسلة تحجبها ليلًا أو اكتبها على ورقة وضعها في العلية أو اتركها مع شخص تثق به. تأكد من إمكانية استعادتها عند الحاجة.</li>
+      </ol>
+      <p><a href="documentation.html#padlock">المزيد عن القفل</a></p>
+    </div>
+  </div>
+</section>
+
+<section tabindex="-1" id="install" class="install" aria-labelledby="install-title">
+  <div class="wrap">
+    <p class="eyebrow">ابدأ الليلة</p>
+    <h2 id="install-title">التثبيت بسطر واحد</h2>
+
+    <div class="tabs" role="tablist" aria-label="نظام الحاسوب">
+      <button type="button" role="tab" id="tab-mac" aria-controls="mac" aria-selected="true">Mac</button>
+      <button type="button" role="tab" id="tab-windows" aria-controls="windows" aria-selected="false" tabindex="-1">Windows</button>
+      <button type="button" role="tab" id="tab-linux" aria-controls="linux" aria-selected="false" tabindex="-1">Linux</button>
+    </div>
+
+    <div class="panel on" id="mac" role="tabpanel" aria-labelledby="tab-mac">
+      <h3 class="nojs">Mac</h3>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang ar</code><button class="copy" type="button" data-copied="نُسخ" data-selected="حُدّد">نسخ</button></div>
+      <p>الصقه في Terminal. يعرض السكربت ما يحدث ويطلب مسؤولًا قبل أن يتغير أي شيء.</p>
+    </div>
+
+    <div class="panel" id="windows" role="tabpanel" aria-labelledby="tab-windows">
+      <h3 class="nojs">Windows</h3>
+      <div class="cmd"><code>iex "&amp; { $(irm https://raw.githubusercontent.com/3h4/extrablocker/main/install.ps1) } -Lang ar"</code><button class="copy" type="button" data-copied="نُسخ" data-selected="حُدّد">نسخ</button></div>
+      <p>الصقه في PowerShell. يطلب Windows مسؤولًا قبل أن يتغير أي شيء.</p>
+    </div>
+
+    <div class="panel" id="linux" role="tabpanel" aria-labelledby="tab-linux">
+      <h3 class="nojs">Linux</h3>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang ar</code><button class="copy" type="button" data-copied="نُسخ" data-selected="حُدّد">نسخ</button></div>
+      <p>الصقه في طرفية. يطلب السكربت sudo قبل أن يتغير أي شيء.</p>
+    </div>
+
+    <p class="more"><a href="documentation.html#download">التنزيل بنفسك</a> <span aria-hidden="true">·</span> <a href="documentation.html#pause-blocking">إيقاف الحجب مؤقتًا</a></p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="22" height="22">Extra Blocker</a>
+    <nav aria-label="روابط">
+      <a href="documentation.html">التوثيق</a>
+      <a href="https://github.com/3h4/extrablocker">GitHub</a>
+      <a href="https://github.com/3h4/extrablocker/releases">الإصدارات</a>
+      <a href="https://github.com/3h4/extrablocker/blob/main/LICENSE">الترخيص</a>
+    </nav>
+    <p>برنامج حر بترخيص MIT. <span class="machine">ترجمة آلية. <a href="https://github.com/3h4/extrablocker/issues/new?labels=translation&title=Translation%20(ar)%3A%20">الإبلاغ عن خطأ في الترجمة</a></span></p>
+    <small>صور الأرض من NASA Earth Observatory. <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/">Blue Marble</a> و<a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble</a> و<a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/">السحب</a>.</small>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="لقطة شاشة للتطبيق">
+  <div class="viewer-actions">
+    <button type="button" id="zoom" data-fit="ملاءمة الشاشة">تكبير</button>
+    <button type="button" id="dismiss" autofocus>إغلاق</button>
+  </div>
+  <div class="viewer-image"><img alt=""></div>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="tr" dir="ltr" data-root="../" data-page="index.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>html{background:#030818}</style>
+<link rel="preload" as="image" href="../earth/first-frame.webp">
+<title>Extra Blocker</title>
+<meta name="description" content="Akışlar hiç durmamanız için tasarlanır. Extra Blocker uyku vakti geldiğinde onları kapatır, tüm bilgisayarda ve her tarayıcıda, başka uygulamalara yerleşik olanlarda da.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Blocker">
+<meta property="og:url" content="https://3h4.github.io/extrablocker/tr/">
+<meta property="og:title" content="Extra Blocker">
+<meta property="og:description" content="Geceyi geri alın. Extra Blocker uyku vakti geldiğinde akışları tüm bilgisayarda kapatır.">
+<meta property="og:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Extra Blocker">
+<meta name="twitter:description" content="Geceyi geri alın. Extra Blocker uyku vakti geldiğinde akışları tüm bilgisayarda kapatır.">
+<meta name="twitter:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta name="twitter:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#0b1324">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../home.css?v=d91b710b2620">
+<link rel="alternate" hreflang="en" href="https://3h4.github.io/extrablocker/">
+<link rel="alternate" hreflang="sv" href="https://3h4.github.io/extrablocker/sv/">
+<link rel="alternate" hreflang="zh-Hans" href="https://3h4.github.io/extrablocker/zh/">
+<link rel="alternate" hreflang="hi" href="https://3h4.github.io/extrablocker/hi/">
+<link rel="alternate" hreflang="es" href="https://3h4.github.io/extrablocker/es/">
+<link rel="alternate" hreflang="fr" href="https://3h4.github.io/extrablocker/fr/">
+<link rel="alternate" hreflang="ar" href="https://3h4.github.io/extrablocker/ar/">
+<link rel="alternate" hreflang="bn" href="https://3h4.github.io/extrablocker/bn/">
+<link rel="alternate" hreflang="pt" href="https://3h4.github.io/extrablocker/pt/">
+<link rel="alternate" hreflang="ru" href="https://3h4.github.io/extrablocker/ru/">
+<link rel="alternate" hreflang="ur" href="https://3h4.github.io/extrablocker/ur/">
+<link rel="alternate" hreflang="id" href="https://3h4.github.io/extrablocker/id/">
+<link rel="alternate" hreflang="de" href="https://3h4.github.io/extrablocker/de/">
+<link rel="alternate" hreflang="ja" href="https://3h4.github.io/extrablocker/ja/">
+<link rel="alternate" hreflang="tr" href="https://3h4.github.io/extrablocker/tr/">
+<link rel="alternate" hreflang="x-default" href="https://3h4.github.io/extrablocker/">
+<link rel="canonical" href="https://3h4.github.io/extrablocker/tr/">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../site.js?v=c0d6aa943505" defer></script>
+<script src="../earth/earth.js?v=3a5f4d58a8da" defer></script>
+<script src="../home.js?v=b64fe645df14" defer></script>
+</head>
+<body id="home">
+<div class="space" aria-hidden="true" data-shader="../earth/earth.frag?v=cb2704602fb4" data-catalog="../earth/stars.bin?v=5bc73b99b178"
+  data-switches="../earth/switches.png?v=085ae786d308" data-day="../earth/day.webp?v=b9cd6074f300" data-night="../earth/night.webp?v=f518e0dcfe8b" data-clouds="../earth/clouds.webp?v=bb95d58bca3f"></div>
+<script>
+// Use the previous frame before the browser paints a reload halfway down the page.
+(() => {
+  const host = document.querySelector('.space')
+  const x = Math.min(1, Math.max(0, (innerWidth / innerHeight - .48) / 1.1))
+  host.style.setProperty('--offset', (.175 * x * x * (3 - 2 * x) - .175) * innerWidth + 'px')
+  try {
+    if (performance.getEntriesByType('navigation')[0]?.type !== 'reload') return
+    const frame = JSON.parse(sessionStorage.getItem('earth-frame'))
+    if (frame?.url !== location.href || frame.width !== innerWidth || frame.height !== innerHeight) return
+    host.classList.add('restoring')
+    host.style.backgroundImage = 'url("' + frame.image + '")'
+    host.style.setProperty('--first-light', frame.light)
+    document.body.style.setProperty('--morning', frame.theme)
+    document.body.classList.toggle('day-mode', Number(frame.theme) >= .52)
+    document.documentElement.style.setProperty('--progress', frame.progress)
+  } catch { /* The static poster also works without storage. */ }
+})()
+</script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="28" height="28">Extra Blocker</a>
+    <nav aria-label="Site">
+      <a class="hide-small" href="documentation.html">Belgeler</a>
+      <a class="hide-small" href="https://github.com/3h4/extrablocker">GitHub</a>
+      <details class="langs"><summary aria-label="Dil"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Türkçe</span></summary><ul><li><a href="../index.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../sv/index.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="../zh/index.html" hreflang="zh" lang="zh" data-lang="zh">简体中文</a></li><li><a href="../hi/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li><li><a href="../es/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../fr/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../ar/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="../bn/index.html" hreflang="bn" lang="bn" data-lang="bn">বাংলা</a></li><li><a href="../pt/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="../ru/index.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="../ur/index.html" hreflang="ur" lang="ur" data-lang="ur">اردو</a></li><li><a href="../id/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../de/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../tr/index.html" hreflang="tr" lang="tr" data-lang="tr" aria-current="true">Türkçe</a></li></ul></details>
+      <a class="btn btn-small" href="#install">Yükle</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1><span class="moonlit">Geceyi</span> <span class="gold">geri alın.</span></h1>
+      <p class="lead">Sadece bir video izleyecektiniz. Şimdi gece yarısını geçti. Extra Blocker ile Facebook, Instagram, TikTok, YouTube, X, LinkedIn ve diğer akışları tüm bilgisayarda engelleyebilirsiniz. <span class="tagline">Dikkatinizi bağımlılık yapan algoritmalardan koruyun.</span></p>
+      <div class="actions">
+        <a class="btn" href="#install"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Ücretsiz yükle</a>
+        <a class="btn btn-ghost" href="#a-night">Nasıl çalıştığını görün</a>
+      </div>
+      <p class="free">Mac, Windows ve Linux için açık kaynak</p>
+    </div>
+
+    <a class="scroll" href="#why"><span>↓</span> Gün doğumuna kaydırın</a>
+  </div>
+</section>
+
+<section class="why" aria-labelledby="why">
+  <div class="wrap">
+    <div class="argument">
+      <p class="eyebrow">Durmak neden bu kadar zor</p>
+      <h2 id="why">Suç sizde değil.<br>Suç tasarımda.</h2>
+      <p class="intro">Tütün şirketleri sigaranın bağımlılık yaptığını onlarca yıl bildi ve yine de sattı. Facebook’un ilk başkanı Sean Parker, Facebook’un ve ardından gelen uygulamaların, insan psikolojisindeki bir açığı kullanarak zamanınızı ve dikkatinizi olabildiğince çok tüketmek için yapıldığını anlattı. Ona göre bunu biliyorlardı ve yine de yaptılar. <a class="src" href="https://www.cbsnews.com/news/sean-parker-facebook-takes-advantage-of-vulnerability-in-human-psychology/">CBS News, 2017</a></p>
+      <p class="intro">Para reklamdan geliyor. Meta’nın 2025’teki <b>201 milyar dolarlık</b> gelirinin <b>196 milyarı</b> reklamdan geldi. YouTube reklam ve aboneliklerden <b>60 milyar dolar</b>dan fazla kazandı. Ne kadar uzun kalırsanız, size o kadar çok reklam gösterebiliyorlar. <a class="src" href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx">Meta, 2026</a> <a class="src" href="https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/">Alphabet, 2026</a></p>
+    </div>
+
+    <div class="hooks">
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c-2-2.6-3.8-4-6-4a4 4 0 0 0 0 8c2.2 0 4-1.4 6-4zm0 0c2 2.6 3.8 4 6 4a4 4 0 0 0 0-8c-2.2 0-4 1.4-6 4z"/></svg>
+        <h3>Sonsuz kaydırma</h3>
+        <p>Akış hiç bitmez, bu yüzden durmak için doğal bir yer yoktur. Sonsuz kaydırmayı icat eden kişi <a href="https://www.npr.org/2026/04/07/nx-s1-5775917/why-infinite-scrolls-inventor-wants-to-kill-his-creation">bugün onu kaldırmak istiyor</a>.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg>
+        <h3>Otomatik oynatma</h3>
+        <p>Durmaya karar vermeye vakit bulamadan sonraki video başlamış olur.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16V11a6 6 0 0 0-12 0v5l-2 2h16zM10 20.5a2 2 0 0 0 4 0"/></svg>
+        <h3>Bildirimler</h3>
+        <p>Bir ses ya da kırmızı bir sayı, tam yatmayı düşünürken sizi geri çeker.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12H9c5 0 2-7 7.5-7M9 12c5 0 2 7 7.5 7"/></svg>
+        <h3>Öneriler</h3>
+        <p>İzledikleriniz algoritmayı eğitir. Her öneri kalmanız için yeni bir neden sunar. <strong class="hook-end">Kapana kısıldınız. Algoritma her tıklamadan öğrenir.</strong></p>
+      </div>
+    </div>
+
+    <div class="court">
+      <p>Tütün şirketlerinin hesap vermesi onlarca yıl sürdü. Teknoloji şirketleri için bu başladı.</p>
+      <p>Şubat 2026’da Avrupa Komisyonu, TikTok’un sonsuz kaydırma, otomatik oynatma ve bildirimler gibi bağımlılık yapan tasarımının AB’nin Dijital Hizmetler Yasası’nı ihlal ettiğine dair ön bulgularını açıkladı. TikTok bu bulguları reddetti. <a class="src" href="https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act">Avrupa Komisyonu</a></p>
+      <p>Mart 2026’da Los Angeles’ta bir jüri, Meta ve YouTube’un platformlarının tasarımında ya da yönetiminde ihmalkâr davrandığına ve bunun bugün 20 yaşında olan genç bir kadının zarar görmesinde önemli bir etken olduğuna karar verdi. Kendi anlatımına göre çocukken bağımlı hale geldi ve YouTube’a altı yaşında başladı. Jüri ona 6 milyon dolar tazminat verdi. Binlerce benzer dava bekliyor. <a class="src" href="https://abc7.com/post/los-angeles-social-media-addiction-trial-jury-finds-instagram-youtube-liable-landmark-court-case/18771272/">ABC7 Los Angeles</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="cost" aria-labelledby="sleep">
+  <div class="wrap cost-in">
+    <div class="clock" aria-hidden="true">
+      <span class="time" dir="ltr">01:47</span>
+      <span class="note">Sadece bir video daha.</span>
+    </div>
+    <div class="cost-text">
+      <p class="eyebrow">Bedeli ne</p>
+      <h2 id="sleep">Saat bir oluyor. Sonra iki.</h2>
+      <p>Yatakta bir videoyla başlar. Sonra gecenin ortasıdır, çok geç uyursunuz ve yorgun uyanırsınız. Ertesi akşam yine olur.</p>
+      <p>Araştırmacılar aynı örüntüyü yetişkinlerde de görüyor. 844 yetişkinle yapılan bir Belçika çalışmasında yatakta telefon kullanmak daha kötü uyku ve daha fazla yorgunlukla bağlantılıydı. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26688552/">Exelmans ve Van den Bulck, 2016</a></p>
+      <p>Şirketler bunu biliyor. Netflix’in o zamanki CEO’su Reed Hastings 2017’de, bir diziye bağımlı olan kişinin gece geç saatlere kadar uyumadığını, bu yüzden şirketin uykuyla rekabet ettiğini söyledi. <a class="src" href="https://www.entrepreneur.com/business-news/netflix-our-biggest-competitor-is-sleep/293004">Entrepreneur</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="numbers" aria-labelledby="day">
+  <div class="wrap">
+    <h2 id="Catch">Günü <em>yakalayın.</em></h2>
+    <p class="eyebrow">Sadece gece değil</p>
+    <h3 id="day">Akışlar gündüzü de alıyor.</h3>
+    <p class="intro">Extra Blocker onları yalnızca uyku vakti geldiğinde değil, çalışırken ya da ders çalışırken de kapatabilir.</p>
+    <div class="stats">
+      <div class="stat"><p class="num">4,8 saat</p><p>ABD’deki ortalama bir gencin sosyal medyada geçirdiği günlük süre. <a class="src" href="https://news.gallup.com/poll/512576/teens-spend-average-hours-social-media-per-day.aspx">Gallup, 2023</a></p></div>
+      <div class="stat"><p class="num">%40</p><p>ABD’deki gençler, neredeyse sürekli çevrimiçi olduklarını söylüyor. On yıl önce bu oran yüzde 24’tü. <a class="src" href="https://www.pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/">Pew Research Center, 2025</a></p></div>
+      <div class="stat"><p class="num">%11</p><p>44 ülke ve bölgede 11 ile 15 yaş arası öğrenciler, 2022’de sorunlu sosyal medya kullanımı belirtileri gösterdi. 2018’de oran yüzde 7’ydi. <a class="src" href="https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health">DSÖ Avrupa, 2024</a></p></div>
+      <div class="stat"><p class="num">47 saniye</p><p>Gloria Mark’ın 2016 ile 2020 arasındaki çalışmalarında dikkatin başka bir ekrana geçmeden önce bir ekranda kaldığı ortalama süre. 2003’te bu süre iki buçuk dakikaydı. <a class="src" href="https://www.universityofcalifornia.edu/news/how-sharpen-your-attention-and-meet-your-goals-2024">University of California, 2024</a></p></div>
+    </div>
+    <p class="research">En yeni araştırmalar da aynı yönü gösteriyor. 2025’te yaklaşık 100.000 katılımcıyı kapsayan 71 çalışmanın derlemesi, daha fazla kısa video izlemenin daha zayıf dikkat ve daha zayıf dürtü kontrolüyle bağlantılı olduğunu buldu. <a class="src" href="https://doi.org/10.1037/bul0000498">Psychological Bulletin, 2025</a></p>
+  </div>
+</section>
+
+<div class="day-reading">
+<section class="focus evidence" id="research" aria-labelledby="attention-title">
+  <div class="wrap">
+    <p class="eyebrow">Bölünmeler</p>
+    <h2 id="attention-title">Sizi ne çekip uzaklaştırıyor?</h2>
+    <p>Psikiyatrist Anders Hansen, bir kitap zorlaştığında hep telefonuna uzandığını fark etti. Svenska Dagbladet için yazdığı bir köşe yazısında kendisine neyin işe yaradığını anlatıyor. <strong>Telefonunu başka bir odada bıraktı ve eskisi gibi okuyabildi.</strong></p>
+    <a class="src" hreflang="sv" href="https://www.svd.se/a/0VG700/anders-hansens-knep-sa-behaller-du-din-koncentrationsformaga">Anders Hansen · Svenska Dagbladet · 2024 · İsveççe</a>
+    <p>Görmezden geldiğiniz bir bildirim bile odağınızı bozabilir. Bir deneyde insanlar, telefonları titrediğinde ya da çaldığında, hiç ellerine almasalar bile bir dikkat görevinde daha kötü sonuç aldı.</p>
+    <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26121498/">Stothart ve arkadaşları · Journal of Experimental Psychology: Human Perception and Performance · 2015</a>
+  </div>
+</section>
+
+<section class="focus evidence" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="eyebrow">Odaklanma zamanı</p>
+    <h2 id="access-title">Daha seyrek kontrol edince ne değişir?</h2>
+    <p>237 kişiyle yapılan bir saha deneyinde bazı kişiler telefon bildirimlerini anında değil, günde üç kez toplu olarak aldı. <strong>Daha dikkatli, daha iyi bir ruh hâlinde ve telefonlarına daha hâkim hissettiler, ayrıca daha az stres bildirdiler.</strong></p>
+    <a class="src" href="https://doi.org/10.1016/j.chb.2019.07.016">Fitz ve arkadaşları · Computers in Human Behavior · 2019</a>
+    <p>Ayrı bir randomize çalışmada araştırmacılar akıllı telefonlarda internet erişimini iki hafta engelledi. Aramalar, mesajlar ve bilgisayarda internet kullanılabilir kaldı. Ortalamada katılımcılar sürekli dikkat testinde daha iyi sonuç aldı ve ruh sağlıklarının ve iyi oluşlarının daha iyi olduğunu bildirdi.</p>
+    <a class="src" href="https://doi.org/10.1093/pnasnexus/pgaf017">Castelo ve arkadaşları · PNAS Nexus · 2025</a>
+  </div>
+</section>
+
+<section class="focus" aria-labelledby="focus-title">
+  <div class="wrap">
+    <p class="eyebrow">Odaklanma ve akış</p>
+    <h2 id="focus-title">Bir düşünceyi tamamlamak için zaman</h2>
+    <p>Cal Newport, Deep Work adlı kitabında zor işlere tüm dikkatimizi kesintisiz vererek nasıl yaklaşabileceğimizi anlatır.</p>
+    <p>Önce aynı paragrafı üç kez okursunuz. Sonra her şey yerine oturur ve zamanın nasıl geçtiğini unutursunuz.</p>
+    <a class="src" href="https://calnewport.com/writing/">Cal Newport · Deep Work · 2016</a>
+    <details>
+      <summary>Odaklanma araştırmaları</summary>
+      <p>Başlamadan önce istek geldiğinde ne yapacağınıza karar verin, örneğin “YouTube’u açmak istersem bir cümle daha yazarım”. 94 çalışmada bu tür planlar insanların hedeflerine ulaşmasına açıkça yardımcı oldu.</p>
+      <a class="src" href="https://doi.org/10.1016/S0065-2601(06)38002-1">Gollwitzer ve Sheeran · Advances in Experimental Social Psychology · 2006</a>
+      <p>Kalkmadan önce nereden yeniden başlayacağınızı not alın. Dört çalışmada, zaman darken böyle kısa bir plan insanların sıradaki işe odaklanmasına yardımcı oldu.</p>
+      <a class="src" href="https://doi.org/10.1287/orsc.2017.1184">Leroy ve Glomb · Organization Science · 2018</a>
+      <p>Araştırmacılar 124 yetişkinden bir hafta boyunca e-postalarını günde en fazla üç kez kontrol etmelerini istediğinde, sınırsız bir haftaya göre daha az stres hissettiler.</p>
+      <a class="src" href="https://doi.org/10.1016/j.chb.2014.11.005">Kushlev ve Dunn · Computers in Human Behavior · 2015</a>
+    </details>
+  </div>
+</section>
+
+<section class="turn" aria-labelledby="willpower">
+  <div class="wrap">
+    <h2 id="willpower">İrade yetmez.</h2>
+    <p>Ekranın öbür tarafında, kaldığınız her dakikadan para kazanan şirketler var. Gece saat birde yorgunsunuz. Algoritma hiç yorulmaz.</p>
+    <p>Odysseus, sirenlerin şarkısına karşı koyamayacağını biliyordu. Bu yüzden şarkıyı duymadan önce kendini geminin direğine bağlattı.</p>
+    <p class="punch">Extra Blocker karşı ağırlıktır. Dinlenmişken bir kez karar verirsiniz, bilgisayar da buna bağlı kalır.</p>
+  </div>
+</section>
+
+<section tabindex="-1" class="story" id="a-night" aria-labelledby="story">
+  <div class="wrap">
+    <h2 id="story">Extra Blocker ile bir gece</h2>
+    <div class="step">
+      <div class="step-text">
+        <p class="kicker">Gündüz</p>
+        <h3>Dinlenmişken karar verin.</h3>
+        <p>Haftayı bir kez çizin. Listeler sonra her gece kendiliğinden açılıp kapanır, bir listedeki uygulamalar da beş dakika önceden uyarıyla kapatılır.</p>
+      </div>
+      <a class="screenshot" data-replay="Tekrarla" href="../images/app/tr-schedule.png?v=eb4fe8dbfb2d" aria-label="Ekran görüntüsünü büyüt. Geceleri engelleyen bir listeyle Extra Blocker uygulaması 22:00 → 06:00"><img src="../images/app/tr-schedule.png?v=eb4fe8dbfb2d" alt="Geceleri engelleyen bir listeyle Extra Blocker uygulaması 22:00 → 06:00" width="3240" height="1980" loading="lazy">
+  <div class="film film-schedule" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Genel bakış</span>
+      <span>DNS koruması</span>
+      <small>Listeler</small>
+      <span>Evening scroll</span><span>Workday</span><span>Gece</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Gece</strong>
+    <div class="film-tabs"><span>Web siteleri</span><span>Uygulamalar</span><b>Program</b></div>
+    <div class="film-week" dir="ltr">
+      <div><small>20</small><small>22</small><small>00</small><small>02</small><small>04</small><small>06</small><small>08</small></div>
+      <span style="--column:0"><small>Pzt</small><i></i></span><span style="--column:1"><small>Sal</small><i></i></span><span style="--column:2"><small>Çar</small><i></i></span><span style="--column:3"><small>Per</small><i></i></span><span style="--column:4"><small>Cum</small><i></i></span><span style="--column:5"><small>Cmt</small><i></i></span><span style="--column:6"><small>Paz</small><i></i></span>
+      <svg viewBox="0 0 24 24"><path d="M3 2L22 14L13 15L9 23Z" fill="white" stroke="#142639" stroke-width="1.5"/></svg>
+    </div>
+    <div class="film-hours" dir="ltr">22:00 → 06:00</div>
+    </div>
+  </div></a>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="Tekrarla" href="../images/app/tr-padlock.png?v=7ba76a017b63" aria-label="Ekran görüntüsünü büyüt. youtube.com, tiktok.com ve reddit.com içeren Evening scroll listesi"><img src="../images/app/tr-padlock.png?v=7ba76a017b63" alt="youtube.com, tiktok.com ve reddit.com içeren Evening scroll listesi" width="3240" height="1980" loading="lazy">
+  <div class="film film-padlock" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Genel bakış</span>
+      <span>DNS koruması</span>
+      <small>Listeler</small>
+      <span>Evening scroll</span><span>Workday</span><span>Gece</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Evening scroll</strong>
+    <div class="film-tabs"><b>Web siteleri</b><span>Uygulamalar</span><span>Program</span></div>
+    <div class="film-field"><bdi class="film-type">reddit.com</bdi><b>Engelle</b></div>
+    <div class="film-row">youtube.com</div><div class="film-row">tiktok.com</div>
+    <div class="film-row film-add">reddit.com</div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">Akşam</p>
+        <h3>Engellemesi kolay. Geri alması zor.</h3>
+        <p>Yeni bir web sitesini her zaman ekleyebilirsiniz. Bir şeyi kaldırmak için yönetici gerekir ve kilit 15 dakika sonra yeniden kapanır.</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="Tekrarla" href="../images/app/tr-evening.png?v=ce86bcbb795a" aria-label="Ekran görüntüsünü büyüt. Gece 1.20’de üç listeli genel bakış, ikisi engelliyor"><img src="../images/app/tr-evening.png?v=ce86bcbb795a" alt="Gece 1.20’de üç listeli genel bakış, ikisi engelliyor" width="3240" height="1980" loading="lazy">
+  <div class="film film-evening" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Genel bakış</span>
+      <span>DNS koruması</span>
+      <small>Listeler</small>
+      <span>Evening scroll</span><span>Workday</span><span>Gece</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Genel bakış</strong>
+    <div class="film-field"><bdi class="film-type">youtube.com</bdi><small dir="ltr">⌘ F</small></div>
+    <div class="film-result">youtube.com engelli, engelleyen: Gece<br><b>Şimdi engelliyor · serbest bırakır saat 06:00</b></div>
+    <div class="film-row">Gece<b>Engelliyor</b></div>
+    <div class="film-row">Workday<b>Şu an açık</b></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">Gece 1.20</p>
+        <h3>Sizi uyanık tutan her şey kapalı.</h3>
+        <p>Uygulamaya youtube.com’un neden açılmadığını sorun, hangi listelerin onu durdurduğunu söylesin.</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="Tekrarla" href="../images/app/tr-protection.png?v=df36f3033d5b" aria-label="Ekran görüntüsünü büyüt. Korumalar ve DNS hizmetleri listesiyle DNS koruması sayfası"><img src="../images/app/tr-protection.png?v=df36f3033d5b" alt="Korumalar ve DNS hizmetleri listesiyle DNS koruması sayfası" width="3240" height="1980" loading="lazy">
+  <div class="film film-protection" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Genel bakış</span>
+      <span>DNS koruması</span>
+      <small>Listeler</small>
+      <span>Evening scroll</span><span>Workday</span><span>Gece</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>DNS koruması</strong>
+    <div class="film-check"><i>✓</i>Bilgisayarın DNS’i Extra Blocker üzerinden geçiyor</div>
+    <div class="film-hint">Aksi halde Extra Blocker’u atlatabilecek şifreli DNS. Günün her saatinde engellenir.</div>
+    <div class="film-row">dns.google<i>✓</i></div>
+    <div class="film-row">cloudflare-dns.com<i>✓</i></div>
+    <div class="film-row">quad9.net<i>✓</i></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">Bütün gece</p>
+        <h3>Başka bir tarayıcı işe yaramaz.</h3>
+        <p>Engelleme tüm uygulamalar ve tarayıcılar için geçerlidir, başka uygulamalara yerleşik olanlar için de. Aksi halde atlatabilecek bilinen DNS hizmetleri günün her saatinde kapalıdır.</p>
+      </div>
+    </div>
+    <p class="morning"><span>06:00</span> Listeler kendiliğinden serbest bırakır. Uyudunuz.</p>
+    <div class="setup" id="accounts">
+      <p class="kicker">İlk geceden önce</p>
+      <h3>Aynı bilgisayarda iki hesap</h3>
+      <p>Kilit, yöneticinin parolasından asla daha güçlü değildir. Bu yüzden bilgisayara iki hesap verin ve birini erişemeyeceğiniz bir yerde tutun.</p>
+      <ol>
+        <li><b>Bir standart hesap</b>, geri kalan her şey için, her gün. Engel ekleyebilir ama kaldıramaz ve Extra Blocker'ı kaldıramaz.</li>
+        <li><b>Bir yönetici hesabı</b>, ezbere bilmediğiniz uzun bir parolayla. Kilidi açabilen, bir engeli kaldırabilen ya da Extra Blocker'ı kaldırabilen yalnızca odur.</li>
+        <li><b>Parolayı gece ulaşamayacağınız bir yerde tutun.</b> Gece engellenen bir mesajlaşma uygulaması kullanın, parolayı bir kâğıda yazıp tavan arasına koyun veya güvendiğiniz birine emanet edin. Gerektiğinde geri alabilmelisiniz.</li>
+      </ol>
+      <p><a href="documentation.html#padlock">Kilit hakkında daha fazlası</a></p>
+    </div>
+  </div>
+</section>
+
+<section tabindex="-1" id="install" class="install" aria-labelledby="install-title">
+  <div class="wrap">
+    <p class="eyebrow">Bu gece başlayın</p>
+    <h2 id="install-title">Tek satırla yükleyin</h2>
+
+    <div class="tabs" role="tablist" aria-label="Bilgisayarın sistemi">
+      <button type="button" role="tab" id="tab-mac" aria-controls="mac" aria-selected="true">Mac</button>
+      <button type="button" role="tab" id="tab-windows" aria-controls="windows" aria-selected="false" tabindex="-1">Windows</button>
+      <button type="button" role="tab" id="tab-linux" aria-controls="linux" aria-selected="false" tabindex="-1">Linux</button>
+    </div>
+
+    <div class="panel on" id="mac" role="tabpanel" aria-labelledby="tab-mac">
+      <h3 class="nojs">Mac</h3>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang tr</code><button class="copy" type="button" data-copied="Kopyalandı" data-selected="Seçildi">Kopyala</button></div>
+      <p>Terminal’e yapıştırın. Betik ne olduğunu gösterir ve bir şey değişmeden önce yönetici ister.</p>
+    </div>
+
+    <div class="panel" id="windows" role="tabpanel" aria-labelledby="tab-windows">
+      <h3 class="nojs">Windows</h3>
+      <div class="cmd"><code>iex "&amp; { $(irm https://raw.githubusercontent.com/3h4/extrablocker/main/install.ps1) } -Lang tr"</code><button class="copy" type="button" data-copied="Kopyalandı" data-selected="Seçildi">Kopyala</button></div>
+      <p>PowerShell’e yapıştırın. Windows bir şey değişmeden önce yönetici ister.</p>
+    </div>
+
+    <div class="panel" id="linux" role="tabpanel" aria-labelledby="tab-linux">
+      <h3 class="nojs">Linux</h3>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang tr</code><button class="copy" type="button" data-copied="Kopyalandı" data-selected="Seçildi">Kopyala</button></div>
+      <p>Bir terminale yapıştırın. Betik bir şey değişmeden önce sudo ister.</p>
+    </div>
+
+    <p class="more"><a href="documentation.html#download">Kendiniz indirin</a> <span aria-hidden="true">·</span> <a href="documentation.html#pause-blocking">Engellemeyi duraklat</a></p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="22" height="22">Extra Blocker</a>
+    <nav aria-label="Bağlantılar">
+      <a href="documentation.html">Belgeler</a>
+      <a href="https://github.com/3h4/extrablocker">GitHub</a>
+      <a href="https://github.com/3h4/extrablocker/releases">Sürümler</a>
+      <a href="https://github.com/3h4/extrablocker/blob/main/LICENSE">Lisans</a>
+    </nav>
+    <p>MIT lisansıyla özgür yazılım. <span class="machine">Makine çevirisi. <a href="https://github.com/3h4/extrablocker/issues/new?labels=translation&title=Translation%20(tr)%3A%20">Çeviri hatası bildir</a></span></p>
+    <small>Dünya görüntüleri NASA Earth Observatory’den. <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/">Blue Marble</a>, <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble</a> ve <a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/">bulutlar</a>.</small>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="Uygulamanın ekran görüntüsü">
+  <div class="viewer-actions">
+    <button type="button" id="zoom" data-fit="Ekrana sığdır">Yakınlaştır</button>
+    <button type="button" id="dismiss" autofocus>Kapat</button>
+  </div>
+  <div class="viewer-image"><img alt=""></div>
+</dialog>
+</body>
+</html>

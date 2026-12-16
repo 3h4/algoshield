@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>Neredeyse bitti</h2>
+<p>Extra Blocker kuruldu ve hizmet çalışıyor. İki şey Sistem Ayarları'nda onayınızı ister, çünkü macOS bunları bir kurulum programına yaptırmaz:</p>
+<ul>
+<li>Tarayıcılarda güvenli DNS'i kapatan <b>profil</b>: onu Gizlilik ve Güvenlik, Profiller altında ya da yeni macOS'ta Genel, Aygıt Yönetimi altında onaylayın.</li>
+<li><b>Santa</b>, kurulduysa: Santa'nın sistem genişletmesine izin verin (macOS 14: Gizlilik ve Güvenlik altında, macOS 15 ve sonrası: Genel, Giriş Öğeleri ve Uzantılar altında) ve Gizlilik ve Güvenlik, Tam Disk Erişimi altında <code>com.northpolesec.santa.daemon</code> öğesini açın. O zamana kadar uygulamalar yalnızca dakikada bir kapatılır ve arada yeniden açılabilir.</li>
+</ul>
+<p>Extra Blocker uygulaması, Uygulamalar bölümünde Santa'nın hâlâ bekleyip beklemediğini gösterir.</p>
+<p>Bir şey ters giderse bu komut DNS'i geri verir ve uygulamaların hemen yeniden açılmasına izin verir:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

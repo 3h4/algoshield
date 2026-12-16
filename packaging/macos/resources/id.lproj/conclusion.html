@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>Hampir selesai</h2>
+<p>Extra Blocker sudah terpasang dan layanannya berjalan. Dua hal perlu persetujuan Anda di Pengaturan Sistem, karena macOS tidak mengizinkan pemasang melakukannya:</p>
+<ul>
+<li><b>Profil</b> yang mematikan DNS aman di browser: setujui di Privasi & Keamanan, Profil, atau di macOS yang lebih baru di Umum, Manajemen Perangkat.</li>
+<li><b>Santa</b>, jika dipasang: izinkan ekstensi sistem dari Santa (macOS 14: di Privasi & Keamanan, macOS 15 dan yang lebih baru: di Umum, Item Masuk & Ekstensi) dan nyalakan <code>com.northpolesec.santa.daemon</code> di Privasi & Keamanan, Akses Disk Penuh. Sampai saat itu aplikasi hanya ditutup sekali per menit dan bisa dibuka lagi di antaranya.</li>
+</ul>
+<p>Aplikasi Extra Blocker menunjukkan di bagian Aplikasi apakah Santa masih menunggu.</p>
+<p>Kalau ada yang salah, perintah ini mengembalikan DNS dan langsung membiarkan aplikasi terbuka lagi:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

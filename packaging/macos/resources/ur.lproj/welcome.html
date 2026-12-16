@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>Extra Blocker</h2>
+<p>Extra Blocker آپ کے شیڈول کے مطابق پورے کمپیوٹر کے لیے ویب سائٹس بلاک کرتا ہے، دوسری ایپس میں بنے براؤزرز میں بھی۔</p>
+<p>انسٹال کرنے پر یہ ہوتا ہے:</p>
+<ul>
+<li>پروگرام <code>extrablocker</code> اور <code>extrablockerd</code> ‏/usr/local/bin میں جاتے ہیں، اور ایپ ایپلیکیشنز میں۔</li>
+<li>سروس شروع ہوتی ہے اور کمپیوٹر کا DNS بنتی ہے، لیکن صرف ہیلتھ چیک کا جواب دینے کے بعد۔ پرانی DNS سیٹنگز پہلے محفوظ کی جاتی ہیں۔</li>
+<li>براؤزرز میں محفوظ DNS بند کرنے والی ایک پروفائل کھلتی ہے۔ اسے سسٹم سیٹنگز میں رازداری اور سلامتی، پروفائلز میں، یا نئے macOS میں عام، ڈیوائس مینجمنٹ میں منظور کریں۔</li>
+<li>فہرست شروع ہونے پر اس کی ایپس بند کی جاتی ہیں۔ پانچ منٹ پہلے ایک اطلاع آتی ہے، تاکہ آپ کو محفوظ کرنے کا وقت ملے۔</li>
+<li>اگر کمپیوٹر پر macOS 14 یا نیا ہو اور پہلے سے وہی یا نیا Santa نہ ہو تو North Pole Security کا Santa بھی انسٹال ہوتا ہے۔ Santa آپ کی فہرستوں کی ایپس کو شروع ہونے سے روکتا ہے۔ کسٹمائز میں آپ اسے چھوڑ سکتے ہیں۔</li>
+</ul>
+<p>اگر کچھ غلط ہو تو یہ کمانڈ فوراً DNS واپس دیتا ہے، چاہے انسٹالیشن ٹوٹی ہو:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

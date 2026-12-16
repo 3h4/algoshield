@@ -1,0 +1,10 @@
+#!/bin/sh
+# Extra Blocker: runs as root after the package has put the files in place. The Go
+# installer does the real work, the same steps as `sudo extrablocker install`, and
+# everything it prints ends up in /var/log/install.log. Santa is a choice of its own
+# in this package, installed before this runs, so the Go installer leaves it alone.
+set -e
+DIR="/Library/Application Support/ExtraBlocker/installer"
+"$DIR/extrablocker" install --from "$DIR" --yes --no-santa
+rm -rf "$DIR"
+exit 0

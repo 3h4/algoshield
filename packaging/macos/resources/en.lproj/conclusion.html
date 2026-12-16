@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>Almost done</h2>
+<p>Extra Blocker is installed and the service is running. Two things need your approval in System Settings, since macOS does not let an installer do them:</p>
+<ul>
+<li><b>The profile</b> that turns off secure DNS in the browsers: approve it under Privacy and Security, Profiles, or in newer macOS under General, Device Management.</li>
+<li><b>Santa</b>, if it was installed: allow the system extension from Santa (macOS 14: under Privacy and Security, macOS 15 and later: under General, Login Items and Extensions) and turn on <code>com.northpolesec.santa.daemon</code> under Privacy and Security, Full Disk Access. Until then the apps are only closed once a minute and can be started again in between.</li>
+</ul>
+<p>The Extra Blocker app shows under Apps whether Santa is still waiting.</p>
+<p>If something goes wrong, this command gives the DNS back and lets the apps start again at once:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+    <!-- The choices' titles and descriptions are keys in resources/<language>.lproj/
+         Localizable.strings, and the pages are there too, so Installer speaks the
+         person's language and English otherwise. -->
+    <title>Extra Blocker</title>
+    <welcome file="welcome.html" mime-type="text/html"/>
+    <conclusion file="conclusion.html" mime-type="text/html"/>
+    <options customize="allow" require-scripts="true" allow-external-scripts="no" hostArchitectures="arm64,x86_64"/>
+    <domains enable_anywhere="false" enable_currentUserHome="false" enable_localSystem="true"/>
+    <volume-check>
+        <allowed-os-versions><os-version min="12.0"/></allowed-os-versions>
+    </volume-check>
+    <!-- santa -->
+    <script><![CDATA[
+    // Santa is chosen only where it runs, and only over no Santa or an older one,
+    // never over the same or a newer version.
+    function santaInstalled() {
+        var b = system.files.bundleAtPath('/Applications/Santa.app');
+        return b ? b.CFBundleShortVersionString : null;
+    }
+    function santaFits() {
+        return system.compareVersions(system.version.ProductVersion, '@SANTA_MACOS@') >= 0;
+    }
+    function santaWanted() {
+        if (!santaFits()) {
+            return false;
+        }
+        var v = santaInstalled();
+        return !v || system.compareVersions(v, '@SANTA_VERSION@') < 0;
+    }
+    ]]></script>
+    <!-- end santa -->
+    <choices-outline>
+        <line choice="se.extrablocker"/>
+        <!-- santa -->
+        <line choice="com.northpolesec.santa"/>
+        <!-- end santa -->
+    </choices-outline>
+    <choice id="se.extrablocker" title="EXTRABLOCKER_TITLE" enabled="false" selected="true"
+        description="EXTRABLOCKER_DESCRIPTION">
+        <pkg-ref id="se.extrablocker"/>
+    </choice>
+    <!-- santa -->
+    <choice id="com.northpolesec.santa" title="SANTA_TITLE"
+        start_selected="santaWanted()" start_enabled="santaWanted()"
+        description="SANTA_DESCRIPTION">
+        <pkg-ref id="com.northpolesec.santa"/>
+    </choice>
+    <pkg-ref id="com.northpolesec.santa" version="@SANTA_PKG_VERSION@" onConclusion="none">santa-component.pkg</pkg-ref>
+    <!-- end santa -->
+    <pkg-ref id="se.extrablocker" version="@VERSION@" onConclusion="none">ExtraBlocker-component.pkg</pkg-ref>
+</installer-gui-script>

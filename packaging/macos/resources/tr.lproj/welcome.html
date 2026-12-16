@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>Extra Blocker</h2>
+<p>Extra Blocker, web sitelerini tüm bilgisayar için zamanlamalarınıza göre engeller, başka uygulamalara gömülü tarayıcılarda da.</p>
+<p>Kurulumda şunlar olur:</p>
+<ul>
+<li><code>extrablocker</code> ve <code>extrablockerd</code> programları /usr/local/bin içine, uygulama da Uygulamalar'a konur.</li>
+<li>Hizmet başlar ve bilgisayarın DNS'i olur, ama yalnızca bir sağlık denetimini yanıtladıktan sonra. Eski DNS ayarları önceden kaydedilir.</li>
+<li>Tarayıcılarda güvenli DNS'i kapatan bir profil açılır. Onu Sistem Ayarları'nda Gizlilik ve Güvenlik, Profiller altında ya da yeni macOS'ta Genel, Aygıt Yönetimi altında onaylayın.</li>
+<li>Bir listedeki uygulamalar liste başladığında kapatılır. Beş dakika önce bir bildirim gelir, böylece kaydetmeye vaktiniz olur.</li>
+<li>Bilgisayarda macOS 14 ya da sonrası varsa ve aynı ya da daha yeni bir Santa yoksa North Pole Security'nin Santa'sı da kurulur. Santa, listelerinizdeki uygulamaların açılmasını engeller. Özelleştir altında dışarıda bırakabilirsiniz.</li>
+</ul>
+<p>Bir şey ters giderse bu komut, kurulum bozuk olsa bile DNS'i hemen geri verir:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

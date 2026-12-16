@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="id" dir="ltr" data-root="../" data-page="index.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>html{background:#030818}</style>
+<link rel="preload" as="image" href="../earth/first-frame.webp">
+<title>Extra Blocker</title>
+<meta name="description" content="Feed dibuat agar Anda tidak pernah berhenti. Extra Blocker menutupnya saat waktunya tidur, di seluruh komputer dan di setiap browser, juga yang tertanam di aplikasi lain.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Blocker">
+<meta property="og:url" content="https://3h4.github.io/extrablocker/id/">
+<meta property="og:title" content="Extra Blocker">
+<meta property="og:description" content="Rebut kembali malam Anda. Extra Blocker menutup feed saat waktunya tidur, di seluruh komputer.">
+<meta property="og:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Extra Blocker">
+<meta name="twitter:description" content="Rebut kembali malam Anda. Extra Blocker menutup feed saat waktunya tidur, di seluruh komputer.">
+<meta name="twitter:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta name="twitter:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#0b1324">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../home.css?v=d91b710b2620">
+<link rel="alternate" hreflang="en" href="https://3h4.github.io/extrablocker/">
+<link rel="alternate" hreflang="sv" href="https://3h4.github.io/extrablocker/sv/">
+<link rel="alternate" hreflang="zh-Hans" href="https://3h4.github.io/extrablocker/zh/">
+<link rel="alternate" hreflang="hi" href="https://3h4.github.io/extrablocker/hi/">
+<link rel="alternate" hreflang="es" href="https://3h4.github.io/extrablocker/es/">
+<link rel="alternate" hreflang="fr" href="https://3h4.github.io/extrablocker/fr/">
+<link rel="alternate" hreflang="ar" href="https://3h4.github.io/extrablocker/ar/">
+<link rel="alternate" hreflang="bn" href="https://3h4.github.io/extrablocker/bn/">
+<link rel="alternate" hreflang="pt" href="https://3h4.github.io/extrablocker/pt/">
+<link rel="alternate" hreflang="ru" href="https://3h4.github.io/extrablocker/ru/">
+<link rel="alternate" hreflang="ur" href="https://3h4.github.io/extrablocker/ur/">
+<link rel="alternate" hreflang="id" href="https://3h4.github.io/extrablocker/id/">
+<link rel="alternate" hreflang="de" href="https://3h4.github.io/extrablocker/de/">
+<link rel="alternate" hreflang="ja" href="https://3h4.github.io/extrablocker/ja/">
+<link rel="alternate" hreflang="tr" href="https://3h4.github.io/extrablocker/tr/">
+<link rel="alternate" hreflang="x-default" href="https://3h4.github.io/extrablocker/">
+<link rel="canonical" href="https://3h4.github.io/extrablocker/id/">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../site.js?v=c0d6aa943505" defer></script>
+<script src="../earth/earth.js?v=3a5f4d58a8da" defer></script>
+<script src="../home.js?v=b64fe645df14" defer></script>
+</head>
+<body id="home">
+<div class="space" aria-hidden="true" data-shader="../earth/earth.frag?v=cb2704602fb4" data-catalog="../earth/stars.bin?v=5bc73b99b178"
+  data-switches="../earth/switches.png?v=085ae786d308" data-day="../earth/day.webp?v=b9cd6074f300" data-night="../earth/night.webp?v=f518e0dcfe8b" data-clouds="../earth/clouds.webp?v=bb95d58bca3f"></div>
+<script>
+// Use the previous frame before the browser paints a reload halfway down the page.
+(() => {
+  const host = document.querySelector('.space')
+  const x = Math.min(1, Math.max(0, (innerWidth / innerHeight - .48) / 1.1))
+  host.style.setProperty('--offset', (.175 * x * x * (3 - 2 * x) - .175) * innerWidth + 'px')
+  try {
+    if (performance.getEntriesByType('navigation')[0]?.type !== 'reload') return
+    const frame = JSON.parse(sessionStorage.getItem('earth-frame'))
+    if (frame?.url !== location.href || frame.width !== innerWidth || frame.height !== innerHeight) return
+    host.classList.add('restoring')
+    host.style.backgroundImage = 'url("' + frame.image + '")'
+    host.style.setProperty('--first-light', frame.light)
+    document.body.style.setProperty('--morning', frame.theme)
+    document.body.classList.toggle('day-mode', Number(frame.theme) >= .52)
+    document.documentElement.style.setProperty('--progress', frame.progress)
+  } catch { /* The static poster also works without storage. */ }
+})()
+</script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="28" height="28">Extra Blocker</a>
+    <nav aria-label="Situs">
+      <a class="hide-small" href="documentation.html">Dokumentasi</a>
+      <a class="hide-small" href="https://github.com/3h4/extrablocker">GitHub</a>
+      <details class="langs"><summary aria-label="Bahasa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Bahasa Indonesia</span></summary><ul><li><a href="../index.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../sv/index.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="../zh/index.html" hreflang="zh" lang="zh" data-lang="zh">简体中文</a></li><li><a href="../hi/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li><li><a href="../es/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../fr/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../ar/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="../bn/index.html" hreflang="bn" lang="bn" data-lang="bn">বাংলা</a></li><li><a href="../pt/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="../ru/index.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="../ur/index.html" hreflang="ur" lang="ur" data-lang="ur">اردو</a></li><li><a href="../id/index.html" hreflang="id" lang="id" data-lang="id" aria-current="true">Bahasa Indonesia</a></li><li><a href="../de/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../tr/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li></ul></details>
+      <a class="btn btn-small" href="#install">Pasang</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1>Rebut <span class="moonlit">kembali</span> <span class="gold">malam Anda.</span></h1>
+      <p class="lead">Tadinya Anda hanya ingin menonton satu video. Sekarang sudah lewat tengah malam. Dengan Extra Blocker, Anda bisa memblokir Facebook, Instagram, TikTok, YouTube, X, LinkedIn dan feed lain di seluruh komputer. <span class="tagline">Lindungi perhatian Anda dari algoritma yang adiktif.</span></p>
+      <div class="actions">
+        <a class="btn" href="#install"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Pasang gratis</a>
+        <a class="btn btn-ghost" href="#a-night">Lihat cara kerjanya</a>
+      </div>
+      <p class="free">Sumber terbuka untuk Mac, Windows, dan Linux</p>
+    </div>
+
+    <a class="scroll" href="#why"><span>↓</span> Gulir sampai matahari terbit</a>
+  </div>
+</section>
+
+<section class="why" aria-labelledby="why">
+  <div class="wrap">
+    <div class="argument">
+      <p class="eyebrow">Kenapa begitu sulit berhenti</p>
+      <h2 id="why">Bukan salah Anda.<br>Itu desainnya.</h2>
+      <p class="intro">Perusahaan rokok tahu selama puluhan tahun bahwa rokok membuat kecanduan, dan tetap menjualnya. Sean Parker, presiden pertama Facebook, pernah bercerita bahwa Facebook dan aplikasi yang menyusul dibuat untuk menyita sebanyak mungkin waktu dan perhatian Anda, dengan memanfaatkan celah dalam psikologi manusia. Menurutnya, mereka paham akan hal itu, dan tetap melakukannya. <a class="src" href="https://www.cbsnews.com/news/sean-parker-facebook-takes-advantage-of-vulnerability-in-human-psychology/">CBS News, 2017</a></p>
+      <p class="intro">Uangnya datang dari iklan. Dari pendapatan Meta sebesar <b>201 miliar dolar</b> pada 2025, <b>196 miliar</b> berasal dari iklan. YouTube meraup lebih dari <b>60 miliar dolar</b> dari iklan dan langganan. Makin lama Anda bertahan, makin banyak iklan yang bisa mereka tampilkan. <a class="src" href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx">Meta, 2026</a> <a class="src" href="https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/">Alphabet, 2026</a></p>
+    </div>
+
+    <div class="hooks">
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c-2-2.6-3.8-4-6-4a4 4 0 0 0 0 8c2.2 0 4-1.4 6-4zm0 0c2 2.6 3.8 4 6 4a4 4 0 0 0 0-8c-2.2 0-4 1.4-6 4z"/></svg>
+        <h3>Gulir tanpa akhir</h3>
+        <p>Feed tidak pernah habis, jadi tidak ada tempat alami untuk berhenti. Penemu gulir tanpa akhir <a href="https://www.npr.org/2026/04/07/nx-s1-5775917/why-infinite-scrolls-inventor-wants-to-kill-his-creation">kini ingin menghapusnya</a>.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg>
+        <h3>Putar otomatis</h3>
+        <p>Video berikutnya sudah mulai sebelum Anda sempat memutuskan berhenti.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16V11a6 6 0 0 0-12 0v5l-2 2h16zM10 20.5a2 2 0 0 0 4 0"/></svg>
+        <h3>Notifikasi</h3>
+        <p>Sebuah bunyi atau angka merah menarik Anda kembali, tepat saat Anda hendak tidur.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12H9c5 0 2-7 7.5-7M9 12c5 0 2 7 7.5 7"/></svg>
+        <h3>Rekomendasi</h3>
+        <p>Apa yang Anda tonton melatih algoritma. Setiap rekomendasi memberi Anda alasan lain untuk tetap menonton. <strong class="hook-end">Anda terjebak. Algoritma belajar dari setiap klik.</strong></p>
+      </div>
+    </div>
+
+    <div class="court">
+      <p>Butuh puluhan tahun sampai perusahaan rokok dimintai pertanggungjawaban. Bagi perusahaan teknologi, hal itu sudah dimulai.</p>
+      <p>Pada Februari 2026, Komisi Eropa menyimpulkan secara awal bahwa desain TikTok yang membuat kecanduan, termasuk gulir tanpa akhir, putar otomatis, dan notifikasi, melanggar Digital Services Act milik Uni Eropa. TikTok menolak temuan itu. <a class="src" href="https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act">Komisi Eropa</a></p>
+      <p>Pada Maret 2026, juri di Los Angeles memutuskan bahwa Meta dan YouTube lalai dalam cara platform mereka dirancang atau dijalankan, dan bahwa hal itu menjadi faktor penting yang merugikan seorang perempuan muda yang kini berusia 20 tahun. Menurutnya, ia kecanduan sejak kecil dan mulai menonton YouTube pada usia enam tahun. Juri memberinya ganti rugi 6 juta dolar. Ribuan kasus serupa masih menunggu. <a class="src" href="https://abc7.com/post/los-angeles-social-media-addiction-trial-jury-finds-instagram-youtube-liable-landmark-court-case/18771272/">ABC7 Los Angeles</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="cost" aria-labelledby="sleep">
+  <div class="wrap cost-in">
+    <div class="clock" aria-hidden="true">
+      <span class="time" dir="ltr">01:47</span>
+      <span class="note">Satu video lagi saja.</span>
+    </div>
+    <div class="cost-text">
+      <p class="eyebrow">Harganya</p>
+      <h2 id="sleep">Sudah pukul satu. Lalu pukul dua.</h2>
+      <p>Dimulai dengan satu video di tempat tidur. Lalu sudah tengah malam, Anda tertidur terlalu larut dan bangun dalam keadaan lelah. Malam berikutnya terjadi lagi.</p>
+      <p>Peneliti melihat pola yang sama pada orang dewasa. Dalam sebuah studi di Belgia dengan 844 orang dewasa, ponsel di tempat tidur berkaitan dengan tidur yang lebih buruk dan rasa lelah yang lebih besar. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26688552/">Exelmans dan Van den Bulck, 2016</a></p>
+      <p>Perusahaan-perusahaan itu tahu hal ini. Reed Hastings, CEO Netflix saat itu, mengatakan pada 2017 bahwa orang yang kecanduan sebuah serial akan begadang sampai larut malam, jadi perusahaannya bersaing dengan tidur. <a class="src" href="https://www.entrepreneur.com/business-news/netflix-our-biggest-competitor-is-sleep/293004">Entrepreneur</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="numbers" aria-labelledby="day">
+  <div class="wrap">
+    <h2 id="Catch">Raih <em>siang Anda.</em></h2>
+    <p class="eyebrow">Bukan hanya di malam hari</p>
+    <h3 id="day">Feed juga merebut siang hari.</h3>
+    <p class="intro">Extra Blocker bisa menutupnya saat Anda bekerja atau belajar, bukan hanya saat waktunya tidur.</p>
+    <div class="stats">
+      <div class="stat"><p class="num">4,8 jam</p><p>sehari di media sosial, rerata untuk remaja di Amerika Serikat. <a class="src" href="https://news.gallup.com/poll/512576/teens-spend-average-hours-social-media-per-day.aspx">Gallup, 2023</a></p></div>
+      <div class="stat"><p class="num">40%</p><p>remaja di Amerika Serikat mengaku hampir selalu online. Sepuluh tahun lalu angkanya 24 persen. <a class="src" href="https://www.pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/">Pew Research Center, 2025</a></p></div>
+      <div class="stat"><p class="num">11%</p><p>pelajar berusia 11 sampai 15 tahun di 44 negara dan wilayah menunjukkan tanda penggunaan media sosial yang bermasalah pada 2022, naik dari 7 persen pada 2018. <a class="src" href="https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health">WHO Eropa, 2024</a></p></div>
+      <div class="stat"><p class="num">47 detik</p><p>lamanya perhatian bertahan pada satu layar sebelum berpindah, rerata dalam studi Gloria Mark tahun 2016 sampai 2020. Pada 2003 angkanya dua setengah menit. <a class="src" href="https://www.universityofcalifornia.edu/news/how-sharpen-your-attention-and-meet-your-goals-2024">University of California, 2024</a></p></div>
+    </div>
+    <p class="research">Riset terbaru menunjuk ke arah yang sama. Tinjauan atas 71 studi dengan hampir 100.000 peserta pada 2025 menemukan bahwa lebih banyak menonton video pendek berkaitan dengan perhatian yang lebih buruk dan kendali impuls yang lebih lemah. <a class="src" href="https://doi.org/10.1037/bul0000498">Psychological Bulletin, 2025</a></p>
+  </div>
+</section>
+
+<div class="day-reading">
+<section class="focus evidence" id="research" aria-labelledby="attention-title">
+  <div class="wrap">
+    <p class="eyebrow">Gangguan</p>
+    <h2 id="attention-title">Apa yang menarik Anda menjauh?</h2>
+    <p>Psikiater Anders Hansen menyadari bahwa setiap kali sebuah buku mulai sulit, ia meraih ponselnya. Dalam sebuah kolom untuk Svenska Dagbladet, ia menceritakan apa yang berhasil baginya. <strong>Ia meninggalkan ponselnya di ruangan lain dan bisa membaca seperti dulu.</strong></p>
+    <a class="src" hreflang="sv" href="https://www.svd.se/a/0VG700/anders-hansens-knep-sa-behaller-du-din-koncentrationsformaga">Anders Hansen · Svenska Dagbladet · 2024 · Dalam bahasa Swedia</a>
+    <p>Bahkan notifikasi yang Anda abaikan bisa memecah konsentrasi. Dalam satu eksperimen, orang tampil lebih buruk pada tugas yang menuntut perhatian ketika ponsel mereka bergetar atau berdering, meski mereka tidak pernah mengangkatnya.</p>
+    <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26121498/">Stothart dan rekan · Journal of Experimental Psychology: Human Perception and Performance · 2015</a>
+  </div>
+</section>
+
+<section class="focus evidence" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="eyebrow">Waktu untuk fokus</p>
+    <h2 id="access-title">Apa yang berubah jika Anda lebih jarang memeriksa?</h2>
+    <p>Dalam eksperimen lapangan dengan 237 orang, sebagian menerima notifikasi ponsel yang dikumpulkan tiga kali sehari, bukan langsung saat masuk. <strong>Mereka merasa lebih fokus, suasana hatinya lebih baik, dan lebih mengendalikan ponselnya, serta melaporkan stres yang lebih rendah.</strong></p>
+    <a class="src" href="https://doi.org/10.1016/j.chb.2019.07.016">Fitz dan rekan · Computers in Human Behavior · 2019</a>
+    <p>Dalam uji acak terpisah, peneliti memblokir akses internet di ponsel pintar selama dua minggu. Panggilan, SMS, dan internet di komputer tetap tersedia. Rata-rata, peserta lebih baik dalam tes perhatian berkelanjutan dan melaporkan kesehatan mental serta kesejahteraan yang lebih baik.</p>
+    <a class="src" href="https://doi.org/10.1093/pnasnexus/pgaf017">Castelo dan rekan · PNAS Nexus · 2025</a>
+  </div>
+</section>
+
+<section class="focus" aria-labelledby="focus-title">
+  <div class="wrap">
+    <p class="eyebrow">Konsentrasi dan flow</p>
+    <h2 id="focus-title">Waktu untuk menuntaskan pikiran</h2>
+    <p>Dalam Deep Work, Cal Newport menjelaskan cara mengerjakan tugas sulit dengan perhatian penuh tanpa gangguan.</p>
+    <p>Awalnya Anda membaca paragraf yang sama tiga kali. Lalu semuanya terasa jelas dan Anda lupa waktu.</p>
+    <a class="src" href="https://calnewport.com/writing/">Cal Newport · Deep Work · 2016</a>
+    <details>
+      <summary>Penelitian tentang konsentrasi</summary>
+      <p>Sebelum mulai, putuskan apa yang akan Anda lakukan saat godaan datang, misalnya “kalau saya ingin membuka YouTube, saya akan menulis satu kalimat lagi”. Dalam 94 studi, rencana seperti ini jelas membantu orang mencapai tujuannya.</p>
+      <a class="src" href="https://doi.org/10.1016/S0065-2601(06)38002-1">Gollwitzer dan Sheeran · Advances in Experimental Social Psychology · 2006</a>
+      <p>Sebelum beranjak, catat dari mana harus mulai lagi. Dalam empat studi, rencana singkat seperti itu membantu orang fokus pada hal berikutnya saat waktunya sempit.</p>
+      <a class="src" href="https://doi.org/10.1287/orsc.2017.1184">Leroy dan Glomb · Organization Science · 2018</a>
+      <p>Ketika peneliti meminta 124 orang dewasa memeriksa email paling banyak tiga kali sehari selama seminggu, mereka merasa lebih sedikit stres dibanding minggu tanpa batasan.</p>
+      <a class="src" href="https://doi.org/10.1016/j.chb.2014.11.005">Kushlev dan Dunn · Computers in Human Behavior · 2015</a>
+    </details>
+  </div>
+</section>
+
+<section class="turn" aria-labelledby="willpower">
+  <div class="wrap">
+    <h2 id="willpower">Tekad saja tidak cukup.</h2>
+    <p>Di seberang layar ada perusahaan yang mendapat uang dari setiap menit Anda bertahan. Pukul satu malam Anda lelah. Algoritma tidak pernah lelah.</p>
+    <p>Odiseus tahu ia tidak akan sanggup melawan nyanyian para siren. Karena itu ia minta diikat ke tiang kapal sebelum mendengarnya.</p>
+    <p class="punch">Extra Blocker adalah penyeimbangnya. Anda memutuskan sekali, saat sedang segar, dan komputer memegang keputusan itu.</p>
+  </div>
+</section>
+
+<section tabindex="-1" class="story" id="a-night" aria-labelledby="story">
+  <div class="wrap">
+    <h2 id="story">Satu malam bersama Extra Blocker</h2>
+    <div class="step">
+      <div class="step-text">
+        <p class="kicker">Siang hari</p>
+        <h3>Putuskan saat Anda segar.</h3>
+        <p>Gambar minggunya sekali. Setelah itu daftar menyala dan mati sendiri, malam demi malam, dan aplikasi dalam daftar ditutup dengan peringatan lima menit sebelumnya.</p>
+      </div>
+      <a class="screenshot" data-replay="Ulangi" href="../images/app/id-schedule.png?v=e3504859e556" aria-label="Perbesar tangkapan layar. Aplikasi Extra Blocker dengan daftar yang memblokir di malam hari 22:00 → 06:00"><img src="../images/app/id-schedule.png?v=e3504859e556" alt="Aplikasi Extra Blocker dengan daftar yang memblokir di malam hari 22:00 → 06:00" width="3240" height="1980" loading="lazy">
+  <div class="film film-schedule" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Ringkasan</span>
+      <span>Perlindungan DNS</span>
+      <small>Daftar</small>
+      <span>Evening scroll</span><span>Workday</span><span>Malam</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Malam</strong>
+    <div class="film-tabs"><span>Situs web</span><span>Aplikasi</span><b>Jadwal</b></div>
+    <div class="film-week" dir="ltr">
+      <div><small>20</small><small>22</small><small>00</small><small>02</small><small>04</small><small>06</small><small>08</small></div>
+      <span style="--column:0"><small>Sen</small><i></i></span><span style="--column:1"><small>Sel</small><i></i></span><span style="--column:2"><small>Rab</small><i></i></span><span style="--column:3"><small>Kam</small><i></i></span><span style="--column:4"><small>Jum</small><i></i></span><span style="--column:5"><small>Sab</small><i></i></span><span style="--column:6"><small>Min</small><i></i></span>
+      <svg viewBox="0 0 24 24"><path d="M3 2L22 14L13 15L9 23Z" fill="white" stroke="#142639" stroke-width="1.5"/></svg>
+    </div>
+    <div class="film-hours" dir="ltr">22:00 → 06:00</div>
+    </div>
+  </div></a>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="Ulangi" href="../images/app/id-padlock.png?v=f208ca58a0c6" aria-label="Perbesar tangkapan layar. Daftar Evening scroll dengan youtube.com, tiktok.com, dan reddit.com"><img src="../images/app/id-padlock.png?v=f208ca58a0c6" alt="Daftar Evening scroll dengan youtube.com, tiktok.com, dan reddit.com" width="3240" height="1980" loading="lazy">
+  <div class="film film-padlock" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Ringkasan</span>
+      <span>Perlindungan DNS</span>
+      <small>Daftar</small>
+      <span>Evening scroll</span><span>Workday</span><span>Malam</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Evening scroll</strong>
+    <div class="film-tabs"><b>Situs web</b><span>Aplikasi</span><span>Jadwal</span></div>
+    <div class="film-field"><bdi class="film-type">reddit.com</bdi><b>Blokir</b></div>
+    <div class="film-row">youtube.com</div><div class="film-row">tiktok.com</div>
+    <div class="film-row film-add">reddit.com</div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">Sore hari</p>
+        <h3>Mudah memblokir. Sulit membatalkan.</h3>
+        <p>Anda selalu bisa menambah situs web baru. Menghapus apa pun perlu administrator, dan gemboknya menutup lagi setelah 15 menit.</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="Ulangi" href="../images/app/id-evening.png?v=de143c9e1d03" aria-label="Perbesar tangkapan layar. Ringkasan pukul 1.20 malam dengan tiga daftar, dua di antaranya memblokir"><img src="../images/app/id-evening.png?v=de143c9e1d03" alt="Ringkasan pukul 1.20 malam dengan tiga daftar, dua di antaranya memblokir" width="3240" height="1980" loading="lazy">
+  <div class="film film-evening" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Ringkasan</span>
+      <span>Perlindungan DNS</span>
+      <small>Daftar</small>
+      <span>Evening scroll</span><span>Workday</span><span>Malam</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Ringkasan</strong>
+    <div class="film-field"><bdi class="film-type">youtube.com</bdi><small dir="ltr">⌘ F</small></div>
+    <div class="film-result">youtube.com diblokir oleh Malam<br><b>Memblokir sekarang · melepas pukul 06:00</b></div>
+    <div class="film-row">Malam<b>Memblokir</b></div>
+    <div class="film-row">Workday<b>Terbuka</b></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">Pukul 1.20</p>
+        <h3>Semua yang membuat Anda terjaga sudah tertutup.</h3>
+        <p>Tanyakan ke aplikasi kenapa youtube.com tidak mau terbuka, dan ia akan memberi tahu daftar mana yang menghentikannya.</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="Ulangi" href="../images/app/id-protection.png?v=512a5554aa6f" aria-label="Perbesar tangkapan layar. Halaman Perlindungan DNS dengan perlindungan dan daftar layanan DNS"><img src="../images/app/id-protection.png?v=512a5554aa6f" alt="Halaman Perlindungan DNS dengan perlindungan dan daftar layanan DNS" width="3240" height="1980" loading="lazy">
+  <div class="film film-protection" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Ringkasan</span>
+      <span>Perlindungan DNS</span>
+      <small>Daftar</small>
+      <span>Evening scroll</span><span>Workday</span><span>Malam</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Perlindungan DNS</strong>
+    <div class="film-check"><i>✓</i>DNS komputer lewat Extra Blocker</div>
+    <div class="film-hint">DNS terenkripsi yang bisa melewati Extra Blocker. Diblokir sepanjang hari.</div>
+    <div class="film-row">dns.google<i>✓</i></div>
+    <div class="film-row">cloudflare-dns.com<i>✓</i></div>
+    <div class="film-row">quad9.net<i>✓</i></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">Sepanjang malam</p>
+        <h3>Browser lain tidak membantu.</h3>
+        <p>Pemblokiran berlaku untuk semua aplikasi dan browser, juga yang tertanam di aplikasi lain. Layanan DNS yang dikenal dan bisa meloloskannya ditutup sepanjang hari.</p>
+      </div>
+    </div>
+    <p class="morning"><span>06:00</span> Daftar melepas sendiri. Anda sudah tidur.</p>
+    <div class="setup" id="accounts">
+      <p class="kicker">Sebelum malam pertama</p>
+      <h3>Dua akun di satu komputer</h3>
+      <p>Gembok tidak pernah lebih kuat dari kata sandi administrator. Jadi beri komputer dua akun dan simpan salah satunya di luar jangkauan.</p>
+      <ol>
+        <li><b>Akun standar</b> untuk semua hal lain, setiap hari. Akun ini bisa menambah blokir tetapi tidak bisa menghapusnya, dan tidak bisa mencopot Extra Blocker.</li>
+        <li><b>Akun administrator</b> dengan kata sandi panjang yang tidak Anda hafal. Hanya akun ini yang bisa membuka gembok, menghapus blokir, atau mencopot Extra Blocker.</li>
+        <li><b>Jauhkan kata sandi pada malam hari.</b> Gunakan layanan pesan yang diblokir pada malam hari, simpan catatan di loteng atau titipkan kepada orang tepercaya. Pastikan Anda bisa mengambilnya kembali.</li>
+      </ol>
+      <p><a href="documentation.html#padlock">Selengkapnya tentang gembok</a></p>
+    </div>
+  </div>
+</section>
+
+<section tabindex="-1" id="install" class="install" aria-labelledby="install-title">
+  <div class="wrap">
+    <p class="eyebrow">Mulai malam ini</p>
+    <h2 id="install-title">Pasang dengan satu baris</h2>
+
+    <div class="tabs" role="tablist" aria-label="Sistem komputer">
+      <button type="button" role="tab" id="tab-mac" aria-controls="mac" aria-selected="true">Mac</button>
+      <button type="button" role="tab" id="tab-windows" aria-controls="windows" aria-selected="false" tabindex="-1">Windows</button>
+      <button type="button" role="tab" id="tab-linux" aria-controls="linux" aria-selected="false" tabindex="-1">Linux</button>
+    </div>
+
+    <div class="panel on" id="mac" role="tabpanel" aria-labelledby="tab-mac">
+      <h3 class="nojs">Mac</h3>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang id</code><button class="copy" type="button" data-copied="Tersalin" data-selected="Terpilih">Salin</button></div>
+      <p>Tempel di Terminal. Skrip menunjukkan apa yang terjadi dan meminta administrator sebelum ada yang berubah.</p>
+    </div>
+
+    <div class="panel" id="windows" role="tabpanel" aria-labelledby="tab-windows">
+      <h3 class="nojs">Windows</h3>
+      <div class="cmd"><code>iex "&amp; { $(irm https://raw.githubusercontent.com/3h4/extrablocker/main/install.ps1) } -Lang id"</code><button class="copy" type="button" data-copied="Tersalin" data-selected="Terpilih">Salin</button></div>
+      <p>Tempel di PowerShell. Windows meminta administrator sebelum ada yang berubah.</p>
+    </div>
+
+    <div class="panel" id="linux" role="tabpanel" aria-labelledby="tab-linux">
+      <h3 class="nojs">Linux</h3>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang id</code><button class="copy" type="button" data-copied="Tersalin" data-selected="Terpilih">Salin</button></div>
+      <p>Tempel di terminal. Skrip meminta sudo sebelum ada yang berubah.</p>
+    </div>
+
+    <p class="more"><a href="documentation.html#download">Unduh sendiri</a> <span aria-hidden="true">·</span> <a href="documentation.html#pause-blocking">Jeda pemblokiran</a></p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="22" height="22">Extra Blocker</a>
+    <nav aria-label="Tautan">
+      <a href="documentation.html">Dokumentasi</a>
+      <a href="https://github.com/3h4/extrablocker">GitHub</a>
+      <a href="https://github.com/3h4/extrablocker/releases">Versi</a>
+      <a href="https://github.com/3h4/extrablocker/blob/main/LICENSE">Lisensi</a>
+    </nav>
+    <p>Perangkat lunak bebas dengan lisensi MIT. <span class="machine">Terjemahan mesin. <a href="https://github.com/3h4/extrablocker/issues/new?labels=translation&title=Translation%20(id)%3A%20">Laporkan kesalahan terjemahan</a></span></p>
+    <small>Citra Bumi dari NASA Earth Observatory. <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/">Blue Marble</a>, <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble</a>, dan <a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/">awan</a>.</small>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="Tangkapan layar aplikasi">
+  <div class="viewer-actions">
+    <button type="button" id="zoom" data-fit="Sesuaikan dengan layar">Perbesar</button>
+    <button type="button" id="dismiss" autofocus>Tutup</button>
+  </div>
+  <div class="viewer-image"><img alt=""></div>
+</dialog>
+</body>
+</html>

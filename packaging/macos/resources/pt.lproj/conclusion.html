@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>Quase pronto</h2>
+<p>O Extra Blocker está instalado e o serviço está rodando. Duas coisas precisam da sua aprovação nos Ajustes do Sistema, porque o macOS não deixa um instalador fazê-las:</p>
+<ul>
+<li><b>O perfil</b> que desliga o DNS seguro nos navegadores: aprove-o em Privacidade e Segurança, Perfis, ou no macOS mais novo em Geral, Gerenciamento de Dispositivos.</li>
+<li><b>O Santa</b>, se foi instalado: permita a extensão de sistema do Santa (macOS 14: em Privacidade e Segurança, macOS 15 e posteriores: em Geral, Itens de Início e Extensões) e ative <code>com.northpolesec.santa.daemon</code> em Privacidade e Segurança, Acesso Total ao Disco. Até lá, os apps só são fechados uma vez por minuto e podem ser abertos de novo nesse meio tempo.</li>
+</ul>
+<p>O app Extra Blocker mostra em Apps se o Santa ainda está esperando.</p>
+<p>Se algo der errado, este comando devolve o DNS e deixa os apps abrirem de novo na hora:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

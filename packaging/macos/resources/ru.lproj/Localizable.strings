@@ -1,0 +1,6 @@
+/* The choices in Extra Blocker's installer package. build.sh fills in @VERSION@,
+   @SANTA_VERSION@ and @SANTA_MACOS@. */
+"EXTRABLOCKER_TITLE" = "Extra Blocker @VERSION@";
+"EXTRABLOCKER_DESCRIPTION" = "Служба, блокирующая сайты через DNS, команда extrablocker и приложение. Обязательно.";
+"SANTA_TITLE" = "Santa @SANTA_VERSION@, чтобы останавливать приложения";
+"SANTA_DESCRIPTION" = "Santa от North Pole Security не даёт запускаться приложениям из ваших списков, пока список действует. Нужны macOS @SANTA_MACOS@ и затем ваше разрешение в Системных настройках. Нельзя выбрать, если такой же или более новый Santa уже установлен.";

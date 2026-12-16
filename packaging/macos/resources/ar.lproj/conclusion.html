@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>أوشك الأمر على الانتهاء</h2>
+<p>ثُبّت Extra Blocker والخدمة تعمل. أمران يحتاجان إلى موافقتك في إعدادات النظام، لأن macOS لا يسمح لأي مثبّت بفعلهما:</p>
+<ul>
+<li><b>ملف التعريف</b> الذي يوقف DNS الآمن في المتصفحات: وافق عليه ضمن الخصوصية والأمن، ملفات التعريف، أو في macOS الأحدث ضمن عام، إدارة الجهاز.</li>
+<li><b>Santa</b>، إن ثُبّت: اسمح بامتداد النظام من Santa (macOS 14: ضمن الخصوصية والأمن، macOS 15 وأحدث: ضمن عام، عناصر تسجيل الدخول والإضافات) وشغّل <code>com.northpolesec.santa.daemon</code> ضمن الخصوصية والأمن، الوصول الكامل إلى القرص. حتى ذلك الحين تُغلق التطبيقات مرة كل دقيقة فقط ويمكن فتحها مجددًا في الأثناء.</li>
+</ul>
+<p>يعرض تطبيق Extra Blocker في قسم التطبيقات إن كان Santa لا يزال ينتظر.</p>
+<p>إذا حدث خطأ، يعيد هذا الأمر الـ DNS ويسمح للتطبيقات بالبدء من جديد فورًا:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

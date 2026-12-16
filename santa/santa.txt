@@ -1,0 +1,11 @@
+# Santa, which the Mac package carries for app blocking. build.sh downloads the file
+# and checks it against these lines, and the installer checks it again. Change all of
+# them together, after looking at https://github.com/northpolesec/santa/releases and
+# reading the new package's scripts (see README, "Santa").
+version 2026.10
+file santa-2026.10.pkg
+url https://github.com/northpolesec/santa/releases/download/2026.10/santa-2026.10.pkg
+sha256 9e400e1b91ddaaa62a1ca33c4972a9b2afce870ced90f6df5b591c73a2405ebf
+size 55482233
+team ZMCG7MLDV9
+macos 14.0
